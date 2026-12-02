@@ -33,19 +33,19 @@ export default function Hero() {
       <img src={hero.profileImage} alt={hero.name} className="profile-pic" draggable={false} fetchPriority="high" />
       <div className="hero-meta">
         <div className="meta-name">{hero.name}</div><div>{hero.title}</div>
-        <div className="meta-description">
+        {hero.descriptions.length > 0 && <div className="meta-description">
           {hero.descriptions.map((item) => {
             const Icon = descriptionIcons[item.icon];
             return <div className="meta-description-row" key={item.text}>{Icon && <Icon aria-hidden="true" />}<span>{item.text}</span></div>;
           })}
-        </div>
-        <div className="meta-link">
+        </div>}
+        {hero.primaryLinks.length > 0 && <div className="meta-link">
           {hero.primaryLinks.map((link) => <a className="meta-linkitem" href={link.url} target="_blank" rel="noreferrer" key={link.label}
             aria-haspopup={link.preview === "pdf" ? "dialog" : undefined}
             onPointerEnter={() => { if (link.preview === "pdf") void loadResumePreview(); }}
             onFocus={() => { if (link.preview === "pdf") void loadResumePreview(); }}
             onClick={event => { if (link.preview === "pdf" && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) { event.preventDefault(); setPreview(link); } }}>{link.label}</a>)}
-        </div>
+        </div>}
         <div className="contact-small">{hero.socialLinks.map((item) => {
           const Icon = socialIcons[item.icon];
           return <a key={item.label} aria-label={item.label} title={item.label} href={item.url} target="_blank" rel="noreferrer" className="icon-link">{Icon && <Icon />}</a>;
