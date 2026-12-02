@@ -36,6 +36,22 @@
     "format": "Poster"
   },
   {
+    "date": "2026.06",
+    "title": "Benchmarking Neural Network Potentials for Proton Diffusion in Y-Doped BaZrO₃",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      }
+    ],
+    "event": "TAC-MI Interim Presentation 2026 (Graduate Major in Materials and Information Sciences)",
+    "location": "Institute of Science Tokyo, Tokyo",
+    "format": "Oral",
+    "scope": "Domestic",
+    "kind": "workshop",
+    "link": "https://www.tac-mi.titech.ac.jp/en/activity/2026june-presentation/"
+  },
+  {
     "date": "2026.03",
     "title": "Machine Learning Interatomic Potentials Reveal Surface Proton Diffusion on Perovskite Oxides",
     "authors": [
