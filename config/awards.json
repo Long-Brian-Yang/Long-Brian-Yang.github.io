@@ -2,6 +2,12 @@
   "enabled": true,
   "items": [
     {
+      "title": "Excellence Award, Materials and Informatics Practice School 2026",
+      "organization": "TAC-MI, Institute of Science Tokyo",
+      "year": "2026",
+      "description": "Recognized for proposing a new direction that contributes to solving an industry partner's challenge."
+    },
+    {
       "title": "University-wide Education Program in Data Science and AI (Expert Level)",
       "organization": "Institute of Science Tokyo",
       "year": "2026"
