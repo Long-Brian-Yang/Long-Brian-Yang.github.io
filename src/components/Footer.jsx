@@ -19,7 +19,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="site-footer-content">
-        <p>© {year} {site.copyrightName}.</p>
+        <p>© {year} {site.copyrightName}. <span className="footer-updated">Last updated: {import.meta.env.VITE_BUILD_DATE}</span></p>
         <button
           className={`back-to-top${showBackToTop ? " is-visible" : ""}`}
           type="button"

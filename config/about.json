@@ -2,28 +2,7 @@
   "paragraphs": [
     [
       {
-        "text": "Hi, I'm Long (Brian) Yang, a Ph.D. candidate in the integrated Master's–Ph.D. program at "
-      },
-      {
-        "text": "Institute of Science Tokyo",
-        "strong": true
-      },
-      {
-        "text": " (formerly Tokyo Tech), supervised by Prof. Atsushi Ishikawa, and a "
-      },
-      {
-        "text": "TAC-MI Fellow",
-        "strong": true
-      },
-      {
-        "text": ". My research is in AI for Science, focusing on "
-      },
-      {
-        "text": "machine learning potentials and molecular dynamics",
-        "strong": true
-      },
-      {
-        "text": " for computational chemistry."
+        "text": "Hi, I'm Long (Brian) Yang, a Ph.D. candidate in the integrated Master's–Ph.D. program at Institute of Science Tokyo (formerly Tokyo Tech), supervised by Prof. Atsushi Ishikawa, and a TAC-MI Fellow. My research is in AI for Science."
       }
     ]
   ],
