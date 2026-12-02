@@ -13,7 +13,8 @@
     ],
     "event": "138th CatSJ Meeting (Catalysis Society of Japan)",
     "format": "Oral",
-    "scope": "Domestic"
+    "scope": "Domestic",
+    "location": "Kumamoto"
   },
   {
     "date": "2026.08",
@@ -30,7 +31,8 @@
     "event": "10th Tokyo Conference on Advanced Catalytic Science and Technology (TOCAT10)",
     "location": "Waseda University, Tokyo",
     "scope": "International",
-    "link": "https://tocat.catsj.jp/10"
+    "link": "https://tocat.catsj.jp/10",
+    "format": "Poster"
   },
   {
     "date": "2026.03",
@@ -46,7 +48,8 @@
     ],
     "event": "SCEJ 91st Annual Meeting",
     "location": "Kyoto University, Kyoto",
-    "scope": "Domestic"
+    "scope": "Domestic",
+    "format": "Poster"
   },
   {
     "date": "2026.03",
