@@ -26,32 +26,39 @@ const publicationGroups = [
   { label: "Preprints", types: ["preprint"] },
 ];
 
+const presentationScopes = [
+  { label: "International Conferences", scope: "International" },
+  { label: "Domestic Conferences", scope: "Domestic" },
+];
+
 function PresentationList() {
-  if (!presentations.length) return null;
-  return (
-    <div className="publication-group">
-      <h3 className="publication-group-title">Conference Presentations</h3>
-      <ol className="presentation-list">
-        {presentations.map((item) => (
-          <li className="presentation-item" key={`${item.date}-${item.event}`}>
-            <span className="presentation-date">{item.date}</span>
-            <div className="presentation-body">
-              <div className="presentation-title">{item.link
-                ? <a href={item.link} target="_blank" rel="noreferrer">{item.title}</a>
-                : item.title}</div>
-              <div className="presentation-authors">{item.authors.map((author, index) => author.strong ? <strong key={index}>{author.text}</strong> : <React.Fragment key={index}>{author.text}</React.Fragment>)}</div>
-              <div className="presentation-meta">
-                <span className="presentation-event">{item.event}</span>
-                {item.location && <span>{item.location}</span>}
-                {item.format && <span className="presentation-chip">{item.format}</span>}
-                {item.scope && <span className={`presentation-chip is-${item.scope.toLowerCase()}`}>{item.scope}</span>}
+  return presentationScopes.map(({ label, scope }) => {
+    const items = presentations.filter((item) => (item.scope || "Domestic") === scope);
+    if (!items.length) return null;
+    return (
+      <div className="publication-group" key={scope}>
+        <h3 className="publication-group-title">{label}</h3>
+        <ol className="presentation-list">
+          {items.map((item) => (
+            <li className="presentation-item" key={`${item.date}-${item.event}`}>
+              <span className="presentation-date">{item.date}</span>
+              <div className="presentation-body">
+                <div className="presentation-title">{item.link
+                  ? <a href={item.link} target="_blank" rel="noreferrer">{item.title}</a>
+                  : item.title}</div>
+                <div className="presentation-authors">{item.authors.map((author, index) => author.strong ? <strong key={index}>{author.text}</strong> : <React.Fragment key={index}>{author.text}</React.Fragment>)}</div>
+                <div className="presentation-meta">
+                  <span className="presentation-event">{item.event}</span>
+                  {item.location && <span>{item.location}</span>}
+                  {item.format && <span className={`presentation-chip is-${item.format.toLowerCase()}`}>{item.format}</span>}
+                </div>
               </div>
-            </div>
-          </li>
-        ))}
-      </ol>
-    </div>
-  );
+            </li>
+          ))}
+        </ol>
+      </div>
+    );
+  });
 }
 
 export default function Publications() {
