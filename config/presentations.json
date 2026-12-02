@@ -91,6 +91,26 @@
     "link": "https://catsj137.infotecs.jp/program_detail/"
   },
   {
+    "date": "2025.07",
+    "title": "Self-Supervised Learning by Element Shuffling for Material Property Prediction",
+    "authors": [
+      {
+        "text": "Y. Majima, Y. Oyama, E. Ohta, "
+      },
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": ", A. Ishikawa, J. Otomo, and Y. Sakai"
+      }
+    ],
+    "event": "INNS Workshop on Deep Learning Innovations and Applications (DLIA), IJCNN 2025",
+    "location": "Online",
+    "scope": "International",
+    "link": "https://doi.org/10.1016/j.procs.2025.07.134"
+  },
+  {
     "date": "2025.06",
     "title": "Neural Network Potential-Based Molecular Dynamics Simulations Reveal the Mechanism of Proton Diffusion in Perovskite Oxides",
     "authors": [
