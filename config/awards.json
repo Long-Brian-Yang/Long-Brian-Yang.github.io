@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "title": "University-wide Education Program in Data Science and AI (Expert Level)",
+      "organization": "Institute of Science Tokyo",
+      "year": "2026"
+    },
+    {
+      "title": "TAC-MI Fellowship",
+      "organization": "Institute of Science Tokyo",
+      "year": "2025"
+    },
+    {
+      "title": "Fujitsu Research Internship 2024 Certificate",
+      "organization": "Fujitsu Research",
+      "year": "2024"
+    },
+    {
+      "title": "University First-Class Scholarship (×2)",
+      "organization": "China University of Petroleum, Beijing",
+      "year": "2020, 2021"
+    },
+    {
+      "title": "Second Prize, Asia-Pacific Mathematical Modeling Contest",
+      "organization": "APMCM",
+      "year": "2019"
+    }
+  ]
+}

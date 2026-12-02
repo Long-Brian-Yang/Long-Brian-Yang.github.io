@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dpc-vqa",
+    "image": "assets/sample/figure.png",
+    "title": "Sample text 1",
+    "abstract": "Sample text 2",
+    "authors": [
+      {
+        "text": "Sample text 3"
+      },
+      {
+        "text": "Sample text 4",
+        "strong": true
+      },
+      {
+        "text": "Sample text 5"
+      }
+    ],
+    "venue": "Sample text 6",
+    "ccf": "Sample text 7",
+    "venueType": "conference",
+    "tags": [
+      "Sample text 8",
+      "Sample text 9",
+      "Sample text 10",
+      "Sample text 11"
+    ],
+    "link": "https://example.com/paper.pdf",
+    "citation": "Sample text 12"
+  },
+  {
+    "id": "leaf",
+    "image": "assets/sample/figure.png",
+    "title": "Sample text 13",
+    "abstract": "Sample text 14",
+    "authors": [
+      {
+        "text": "Sample text 15"
+      },
+      {
+        "text": "Sample text 16",
+        "strong": true
+      },
+      {
+        "text": "Sample text 17"
+      }
+    ],
+    "venue": "Sample text 18",
+    "venueType": "preprint",
+    "tags": [
+      "Sample text 19",
+      "Sample text 20",
+      "Sample text 21"
+    ],
+    "link": "https://example.com/paper.pdf",
+    "citation": "Sample text 22"
+  },
+  {
+    "id": "vquala",
+    "image": "assets/sample/figure.png",
+    "title": "Sample text 23",
+    "abstract": "Sample text 24",
+    "authors": [
+      {
+        "text": "Sample text 25"
+      }
+    ],
+    "authorTag": {
+      "label": "Sample text 26",
+      "type": "rank"
+    },
+    "venue": "Sample text 27",
+    "ccf": "Sample text 28",
+    "venueType": "conference",
+    "tags": [
+      "Sample text 29",
+      "Sample text 30",
+      "Sample text 31"
+    ],
+    "link": "https://example.com/paper.pdf",
+    "pdfUrl": "https://example.com/paper.pdf",
+    "citation": "Sample text 32"
+  }
+]

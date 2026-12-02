@@ -1,0 +1,147 @@
+[
+  {
+    "organization": "NGK Corporation",
+    "logo": "assets/logos/ngk.png",
+    "period": "2026.08 — 2026.09",
+    "location": "Asia · On-site",
+    "role": "Research and Development Intern",
+    "details": [
+      {
+        "label": "Type:",
+        "text": "Industrial R&D internship."
+      }
+    ]
+  },
+  {
+    "organization": "TAC-MI · Institute of Science Tokyo",
+    "logo": "assets/logos/tacmi.png",
+    "period": "2025.04 — Present",
+    "location": "Tokyo, Japan",
+    "role": "TAC-MI Fellow",
+    "details": [
+      {
+        "label": "Program:",
+        "text": "Academy for Convergence of Materials and Informatics (TAC-MI), Graduate Major in Materials and Information Sciences."
+      }
+    ]
+  },
+  {
+    "organization": "Institute of Science Tokyo",
+    "logo": "assets/logos/sciencetokyo.svg",
+    "period": "2025.03 — Present",
+    "location": "Tokyo, Japan · On-site",
+    "role": "Research Assistant",
+    "details": [
+      {
+        "label": "Scope:",
+        "text": "Research and development on materials science using machine learning potentials."
+      }
+    ]
+  },
+  {
+    "organization": "Fujitsu Research",
+    "logo": "assets/logos/fujitsu.svg",
+    "period": "2024.09 — 2024.10",
+    "location": "Tokyo, Japan · Hybrid",
+    "role": "Research and Development Intern",
+    "details": [
+      {
+        "label": "Skills:",
+        "text": "DFT, materials science."
+      },
+      {
+        "label": "Recognition:",
+        "text": "Fujitsu Research Internship 2024 certificate of completion."
+      }
+    ]
+  },
+  {
+    "organization": "Rakuten",
+    "logo": "assets/logos/rakuten.svg",
+    "period": "2024.08",
+    "location": "Japan · Remote",
+    "role": "Application Engineer Intern",
+    "details": [
+      {
+        "label": "Skills:",
+        "text": "Python, SQLite."
+      }
+    ]
+  },
+  {
+    "organization": "Fujitsu Research",
+    "logo": "assets/logos/fujitsu.svg",
+    "period": "2024.06 — 2025.05",
+    "location": "Japan",
+    "role": "Research Collaborator",
+    "details": [
+      {
+        "label": "Output:",
+        "text": "Self-Supervised Learning by Element Shuffling for Material Property Prediction — peer-reviewed paper (Procedia Computer Science, 2025), presented at the INNS Workshop on Deep Learning Innovations and Applications (INNS DLIA)."
+      }
+    ]
+  },
+  {
+    "organization": "Japan Science and Technology Agency (JST)",
+    "logo": "assets/logos/jst.png",
+    "period": "2024.04 — Present",
+    "location": "Tokyo, Japan",
+    "role": "Research Assistant",
+    "details": [
+      {
+        "label": "Project:",
+        "text": "Development of next-generation fuel cell systems using innovative materials."
+      }
+    ]
+  },
+  {
+    "organization": "Tokyo Institute of Technology",
+    "logo": "assets/logos/tokyotech.png",
+    "period": "2024.04 — 2025.03",
+    "location": "Tokyo, Japan · On-site",
+    "role": "Research Assistant",
+    "details": [
+      {
+        "label": "Skills:",
+        "text": "DFT, machine learning."
+      }
+    ]
+  },
+  {
+    "organization": "China University of Petroleum, Beijing",
+    "logo": "assets/logos/cup.svg",
+    "period": "2021.12 — 2022.04",
+    "location": "Beijing, China · Hybrid",
+    "role": "Research Assistant",
+    "details": [
+      {
+        "label": "Skills:",
+        "text": "Computer vision, medical imaging."
+      }
+    ]
+  },
+  {
+    "organization": "Xiaomi Technology",
+    "logo": "assets/logos/xiaomi.svg",
+    "period": "2021.06 — 2021.09",
+    "location": "Beijing, China · Hybrid",
+    "role": "Software Development Engineer Intern",
+    "details": []
+  },
+  {
+    "organization": "China Mobile International",
+    "logo": "assets/logos/chinamobile.png",
+    "period": "2020.07",
+    "location": "Hybrid",
+    "role": "Data Scientist Intern",
+    "details": []
+  },
+  {
+    "organization": "China University of Petroleum, Beijing",
+    "logo": "assets/logos/cup.svg",
+    "period": "2019.06",
+    "location": "Beijing, China · On-site",
+    "role": "Project Intern",
+    "details": []
+  }
+]

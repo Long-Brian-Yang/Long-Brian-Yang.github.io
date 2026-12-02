@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "institution": "Institute of Science Tokyo (Science Tokyo)",
+      "logo": "assets/logos/sciencetokyo.svg",
+      "degree": "Master's–Ph.D. Program · TAC-MI Fellow",
+      "field": "Materials Science and Artificial Intelligence",
+      "period": "2024 – 2028",
+      "location": "Tokyo, Japan",
+      "description": "Doctoral program with TAC-MI fellowship, combining materials science and informatics. Supervisor: Prof. Atsushi Ishikawa."
+    },
+    {
+      "institution": "Hitotsubashi University",
+      "logo": "assets/logos/hitotsubashi.png",
+      "degree": "Social Design Scope (non-degree)",
+      "period": "2024.09 – 2024.12",
+      "location": "Tokyo, Japan",
+      "description": "Credit-earning course on Social Design Scope."
+    },
+    {
+      "institution": "Tokyo Institute of Technology",
+      "logo": "assets/logos/tokyotech.png",
+      "degree": "Master's–Ph.D. Program",
+      "field": "Materials Science and Artificial Intelligence",
+      "period": "2023 – 2024",
+      "location": "Tokyo, Japan",
+      "description": "Supervisor: Prof. Atsushi Ishikawa. Merged into Institute of Science Tokyo in October 2024."
+    },
+    {
+      "institution": "China University of Petroleum, Beijing",
+      "logo": "assets/logos/cup.svg",
+      "degree": "Bachelor's Degree",
+      "field": "Computer Science",
+      "period": "2018 – 2022",
+      "location": "Beijing, China",
+      "description": "Supervisor: Guohe Li."
+    }
+  ]
+}

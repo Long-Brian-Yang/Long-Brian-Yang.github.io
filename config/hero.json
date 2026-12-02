@@ -1,0 +1,40 @@
+{
+  "name": "Long (Brian) Yang",
+  "title": "Ph.D. Candidate · Institute of Science Tokyo",
+  "profileImage": "assets/profile.jpg",
+  "brandLogo": "assets/brand-logo.svg",
+  "descriptions": [
+    {
+      "icon": "sparkles",
+      "text": "AI for Science"
+    }
+  ],
+  "primaryLinks": [
+    {
+      "label": "Ishikawa Group",
+      "url": "https://github.com/ishikawa-group"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:longyang2000110m@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Long-Brian-Yang"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?hl=en&user=gSz_-csAAAAJ&view_op=list_works"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/long-yang-327292289"
+    }
+  ]
+}

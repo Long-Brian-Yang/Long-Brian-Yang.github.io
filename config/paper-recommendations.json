@@ -1,0 +1,18 @@
+{
+  "enabled": false,
+  "endpoint": "",
+  "limit": 4,
+  "cacheMinutes": 30,
+  "daily": {
+    "enabled": false,
+    "limit": 4,
+    "cacheMinutes": 360,
+    "keywords": [
+      "Machine Learning Interatomic Potentials",
+      "Molecular Dynamics",
+      "Proton Conduction",
+      "Perovskite Oxides",
+      "Materials Discovery"
+    ]
+  }
+}

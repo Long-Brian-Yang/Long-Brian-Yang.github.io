@@ -1,0 +1,220 @@
+{
+  "dpc-vqa": {
+    "template": "comparison",
+    "abstractExpanded": false,
+    "blendFigureBackground": true,
+    "name": "Sample text 33",
+    "takeaway": "Sample text 34",
+    "highlight": "Sample text 35",
+    "highlightLabel": "Sample text 36",
+    "highlightContext": "Sample text 37",
+    "steps": [
+      {
+        "title": "Sample text 38",
+        "text": "Sample text 39"
+      },
+      {
+        "title": "Sample text 40",
+        "text": "Sample text 41"
+      },
+      {
+        "title": "Sample text 42",
+        "text": "Sample text 43"
+      }
+    ],
+    "category": "Sample text 44",
+    "headline": "Sample text 45",
+    "intro": "Sample text 46",
+    "figure": "assets/sample/figure.png",
+    "figureCaption": "Sample text 47",
+    "resultTitle": "Sample text 48",
+    "resultNote": "Sample text 49",
+    "source": "https://example.com/paper.pdf",
+    "sourceLabel": "Sample text 50",
+    "method": "Sample text 51",
+    "footnote": "Sample text 52",
+    "rows": [
+      {
+        "label": "Sample text 53",
+        "referenceLabel": "Sample text 54",
+        "reference": "0.851",
+        "value": "0.883"
+      },
+      {
+        "label": "Sample text 55",
+        "referenceLabel": "Sample text 56",
+        "reference": "0.832",
+        "value": "0.868"
+      },
+      {
+        "label": "Sample text 57",
+        "referenceLabel": "Sample text 58",
+        "reference": "0.815",
+        "value": "0.841"
+      },
+      {
+        "label": "Sample text 59",
+        "referenceLabel": "Sample text 60",
+        "reference": "0.676",
+        "value": "0.782"
+      },
+      {
+        "label": "Sample text 61",
+        "referenceLabel": "Sample text 62",
+        "reference": "0.632",
+        "value": "0.746"
+      }
+    ]
+  },
+  "leaf": {
+    "template": "budget",
+    "openingLabel": "Sample text 63",
+    "chartTitle": "Sample text 64",
+    "metricTitle": "Sample text 65",
+    "name": "Sample text 66",
+    "takeaway": "Sample text 67",
+    "highlight": "Sample text 68",
+    "highlightLabel": "Sample text 69",
+    "highlightContext": "Sample text 70",
+    "steps": [
+      {
+        "title": "Sample text 71",
+        "text": "Sample text 72"
+      },
+      {
+        "title": "Sample text 73",
+        "text": "Sample text 74"
+      },
+      {
+        "title": "Sample text 75",
+        "text": "Sample text 76"
+      }
+    ],
+    "category": "Sample text 77",
+    "headline": "Sample text 78",
+    "intro": "Sample text 79",
+    "figure": "assets/sample/figure.png",
+    "figureCaption": "Sample text 80",
+    "resultTitle": "Sample text 81",
+    "resultNote": "Sample text 82",
+    "source": "https://example.com/paper.pdf",
+    "sourceLabel": "Sample text 83",
+    "method": "Sample text 84",
+    "rows": [
+      {
+        "label": "10%",
+        "value": "0.749",
+        "secondary": "0.811"
+      },
+      {
+        "label": "20%",
+        "value": "0.841",
+        "secondary": "0.899"
+      },
+      {
+        "label": "30%",
+        "value": "0.868",
+        "secondary": "0.914"
+      }
+    ],
+    "ablationRows": [
+      {
+        "label": "Sample text 88",
+        "value": "0.759",
+        "secondary": "0.812"
+      },
+      {
+        "label": "Sample text 89",
+        "value": "0.834",
+        "secondary": "0.892"
+      },
+      {
+        "label": "Sample text 90",
+        "value": "0.841",
+        "secondary": "0.899"
+      }
+    ],
+    "footnote": "Sample text 91"
+  },
+  "vquala": {
+    "template": "challenge",
+    "openingLabel": "Sample text 92",
+    "taskCaption": "Sample text 93",
+    "name": "Sample text 94",
+    "takeaway": "Sample text 95",
+    "highlight": "Sample text 96",
+    "highlightLabel": "Sample text 97",
+    "highlightContext": "Sample text 98",
+    "steps": [
+      {
+        "title": "Sample text 99",
+        "text": "Sample text 100"
+      },
+      {
+        "title": "Sample text 101",
+        "text": "Sample text 102"
+      },
+      {
+        "title": "Sample text 103",
+        "text": "Sample text 104"
+      }
+    ],
+    "category": "Sample text 105",
+    "headline": "Sample text 106",
+    "intro": "Sample text 107",
+    "figure": "assets/sample/figure.png",
+    "figureCaption": "Sample text 108",
+    "resultTitle": "Sample text 109",
+    "resultNote": "Sample text 110",
+    "source": "https://example.com/paper.pdf",
+    "sourceLabel": "Sample text 111",
+    "method": "Sample text 112",
+    "rows": [
+      {
+        "rank": "Sample text 113",
+        "label": "Sample text 114",
+        "value": "75.70%",
+        "highlighted": false
+      },
+      {
+        "rank": "Sample text 115",
+        "label": "Sample text 116",
+        "value": "75.60%",
+        "highlighted": true
+      },
+      {
+        "rank": "Sample text 117",
+        "label": "Sample text 118",
+        "value": "75.55%",
+        "highlighted": false
+      },
+      {
+        "rank": "Sample text 119",
+        "label": "Sample text 120",
+        "value": "75.10%",
+        "highlighted": false
+      },
+      {
+        "rank": "Sample text 121",
+        "label": "Sample text 122",
+        "value": "72.55%",
+        "highlighted": false
+      }
+    ],
+    "ablationRows": [
+      {
+        "label": "Sample text 123",
+        "value": "65.50%"
+      },
+      {
+        "label": "Sample text 124",
+        "value": "87.10%"
+      },
+      {
+        "label": "Sample text 125",
+        "value": "84.79%"
+      }
+    ],
+    "footnote": "Sample text 126"
+  }
+}

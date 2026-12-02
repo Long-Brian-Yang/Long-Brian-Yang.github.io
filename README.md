@@ -1,64 +1,48 @@
-# Personal Homepage (Jekyll)
+# Long (Brian) Yang · Academic Homepage
 
-This repository hosts an academic personal homepage built with Jekyll (`academicpages` style layout).
+Source for <https://long-brian-yang.github.io>, built with React + Vite on the
+[anleeno-academic](https://github.com/Anleeno/anleeno-academic) template (MIT).
 
-## Local Development
+## Local preview
 
-1. Install dependencies:
-
-```bash
-bundle install
-```
-
-2. Start local preview:
+Node.js 22 or later.
 
 ```bash
-bundle exec jekyll serve --livereload --host 127.0.0.1 --port 4000
+npm install
+npm run dev
 ```
 
-3. Open:
+Then open <http://localhost:5173>.
 
-`http://127.0.0.1:4000/`
+## Updating content
 
-If port `4000` is occupied, run with another port:
+All content lives in `config/`; no React code needs to change.
+
+| What | File |
+| --- | --- |
+| Name, title, photo, social links | `config/hero.json` |
+| Bio paragraph and quote | `config/about.json` |
+| News | `config/news.json` |
+| Publications (grouped by `venueType`: `journal`, `conference`/`workshop`, `preprint`) | `config/publications.json` |
+| Experience | `config/experience.json` |
+| Education / Awards | `config/education.json`, `config/awards.json` |
+| Projects | `config/projects.json` |
+| Theme colors (Science Tokyo "Science Blue" #1c3177) | `config/theme.jsonc` |
+
+Images and logos go in `src/assets/` and are referenced as `assets/...`.
+For a conference entry, set `"ccf": "International"` or `"ccf": "Domestic"` to show a badge.
+
+Check edits with:
 
 ```bash
-bundle exec jekyll serve --host 127.0.0.1 --port 4001
+npm run validate:config
 ```
 
-## Main Files
+## Publishing
 
-- `_config.yml`: global site config, author profile links, SEO settings.
-- `_pages/about.md`: homepage content (education, experience, awards, skills).
-- `_data/navigation.yml`: top navigation links.
-- `assets/css/main.scss` and `_sass/*`: style files.
+Pushing to `main` runs `.github/workflows/deploy-pages.yml`
+(lint → test → build → deploy). In the repository's **Settings → Pages**,
+the source must be set to **GitHub Actions**.
 
-## Content Conventions
-
-- Language: English only.
-- Date format:
-  - Ongoing range: `YYYY.MM - Present`
-  - Finished range: `YYYY.MM - YYYY.MM`
-  - Single event: `YYYY.MM.DD`
-
-## External Profile Links
-
-Profile links in the sidebar are configured in `_config.yml` under `author`, including:
-
-- `googlescholar`
-- `github`
-- `linkedin`
-- `email`
-
-## Build
-
-Generate static output into `_site`:
-
-```bash
-bundle exec jekyll build
-```
-
-## Deployment
-
-This site is intended for GitHub Pages style deployment.
-Push changes to the repository branch used for Pages publishing.
+The previous Jekyll version of this site is preserved in git history
+(commit `05775f9` on `main`).

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "NNP Workflows for Proton Diffusion in Y-Doped BaZrO₃",
+    "image": "assets/projects/nnp-md.svg",
+    "meta": "Materials Simulation",
+    "text": "Comparing neural-network potential workflows for molecular dynamics of proton diffusion in Y-doped BaZrO₃, toward electrolytes for next-generation fuel cells (JST project; published in ACS Omega, 2026).",
+    "action": "github",
+    "link": "https://github.com/Long-Brian-Yang"
+  },
+  {
+    "title": "High-Throughput Thermodynamic Stability Screening",
+    "image": "assets/projects/stability.svg",
+    "meta": "Materials Discovery",
+    "text": "Energy-above-hull and formation-energy workflows to screen candidate materials for phase stability under different conditions, developed during the Fujitsu research internship.",
+    "action": "github",
+    "link": "https://github.com/Long-Brian-Yang"
+  },
+  {
+    "title": "Disaster Volunteer Matching Platform",
+    "image": "assets/projects/volunteer-app.svg",
+    "meta": "Web App",
+    "text": "A web application connecting local governments, volunteers, and hotels during disasters. Backend built with FastAPI and SQLite, with API integrations across stakeholders.",
+    "action": "github",
+    "link": "https://github.com/Long-Brian-Yang"
+  }
+]

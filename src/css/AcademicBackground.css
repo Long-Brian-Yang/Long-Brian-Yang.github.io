@@ -1,0 +1,42 @@
+.academic-section { margin: 1rem 0; scroll-margin-top: 80px; text-align: left; }
+.academic-section > .card-title { margin: 0 0 .3rem; line-height: 1.15; }
+.academic-list { list-style: none; padding: 0; margin: 0; }
+.academic-details { min-width: 0; }
+.academic-item-heading h3 { margin: 0; color: #30323b; font-size: .98rem; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.academic-section .academic-subtitle { margin: .3rem 0 0; color: #626775; font-size: .85rem; line-height: 1.6; text-align: left; }
+.academic-section .academic-description { margin: .45rem 0 0; color: #737783; font-size: .8rem; line-height: 1.7; text-align: left; }
+
+/* School emblem and a two-line record; no parallel cards or oversized dates. */
+.education-path { display: grid; gap: .55rem; }
+.education-path .academic-item { display: grid; grid-template-columns: 38px minmax(0,1fr); gap: 0 .75rem; align-items: start; padding: .8rem .9rem; border: 1px solid #e7e8f0; border-radius: 8px; background: #fff; }
+.school-emblem { display: grid; place-items: center; width: 28px; height: 28px; color: var(--theme-color-soft); }
+.school-emblem svg { width: 21px; height: 21px; stroke-width: 1.35; }
+.education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin-top: .2rem; }
+.education-degree { color: var(--theme-text-color); font-size: .85rem; line-height: 1.5; }
+.education-period { color: #797d88; font-size: .74rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.academic-location { grid-column: 2; color: #797d88; font-size: .75rem; margin-top: .3rem; }
+
+/* Compact honors rows align with the education text without adding card chrome. */
+.awards-list { display: grid; gap: 0; padding: .1rem .9rem; }
+.awards-list .academic-item { display: grid; grid-template-columns: 28px minmax(0,1fr) auto; gap: .75rem; align-items: start; padding: .5rem 0; }
+.honor-emblem { display: grid; place-items: center; width: 28px; height: 24px; color: var(--theme-color-soft); }
+.honor-emblem svg { width: 17px; height: 17px; stroke-width: 1.4; fill: none; }
+.awards-list .academic-item-heading h3 { font-size: .9rem; font-weight: 500; line-height: 1.55; }
+.award-year { padding-top: .15rem; font-size: .74rem; color: #797d88; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.awards-list .academic-subtitle { font-size: .8rem; }
+@media (max-width: 720px) {
+  .education-path .academic-item { grid-template-columns: 24px minmax(0,1fr); gap: .6rem; padding: .75rem; }
+  .school-emblem { width: 24px; height: 26px; }
+  .school-emblem svg { width: 20px; height: 20px; }
+  .education-meta { gap: .2rem .6rem; }
+  .awards-list { padding-inline: .75rem; }
+  .awards-list .academic-item { grid-template-columns: 24px minmax(0,1fr) auto; gap: .6rem; padding: .5rem 0; }
+  .honor-emblem { width: 24px; }
+}
+
+.school-emblem.has-logo { width: 38px; height: 38px; }
+.school-emblem.has-logo img { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 720px) {
+  .education-path .academic-item { grid-template-columns: 32px minmax(0,1fr); }
+  .school-emblem.has-logo { width: 32px; height: 32px; }
+}

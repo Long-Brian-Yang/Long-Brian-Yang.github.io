@@ -1,0 +1,40 @@
+{
+  "paragraphs": [
+    [
+      {
+        "text": "Hi, I'm "
+      },
+      {
+        "text": "Long (Brian) Yang",
+        "strong": true
+      },
+      {
+        "text": ", a Ph.D. candidate in the integrated Master's–Ph.D. program at "
+      },
+      {
+        "text": "Institute of Science Tokyo (formerly Tokyo Tech)",
+        "strong": true
+      },
+      {
+        "text": ", supervised by Prof. Atsushi Ishikawa, and a "
+      },
+      {
+        "text": "TAC-MI Fellow",
+        "strong": true
+      },
+      {
+        "text": ". My research is in "
+      },
+      {
+        "text": "AI for Science",
+        "strong": true
+      },
+      {
+        "text": ": computational chemistry, molecular dynamics, and machine learning potentials."
+      }
+    ]
+  ],
+  "quote": {
+    "text": "萬事勝意 — May all things turn out better than you wish."
+  }
+}
