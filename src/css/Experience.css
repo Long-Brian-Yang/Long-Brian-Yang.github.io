@@ -112,9 +112,7 @@
     padding: 1rem;
     border: 1px solid #e9eaf1;
     border-radius: 10px;
-    background:
-        radial-gradient(circle at 2.15rem 2rem, var(--experience-glow, color-mix(in srgb, var(--theme-color) 10%, transparent)) 0, transparent 7rem),
-        #fff;
+    background: #fff;
     box-shadow: 0 4px 16px rgba(36, 36, 36, 0.035);
     font-size: 0.8rem;
 }
@@ -251,9 +249,7 @@
         margin-left: 0;
         flex-direction: column;
         align-items: center;
-        background:
-            radial-gradient(ellipse 12rem 6.25rem at 50% 1.9rem, var(--experience-mobile-glow, color-mix(in srgb, var(--theme-color) 18%, transparent)) 0, transparent 84%),
-            #fff;
+        background: #fff;
     }
     .timeline-header { flex-direction: column; align-items: center; gap: 0.35rem; }
     .exp-organization { text-align: center; }
