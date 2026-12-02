@@ -66,10 +66,34 @@ export const publications = publicationItems.map((publication) => ({
   image: resolveAsset(publication.image),
 }));
 
-export const experiences = experienceItems.map((experience) => ({
-  ...experience,
-  logo: resolveAsset(experience.logo),
-}));
+// Experience entries are written one role per item; the page groups roles by
+// organization (like LinkedIn) and lists ongoing positions first.
+function periodBounds(period) {
+  const [start, end = start] = period.split(/\s*[—–-]\s*/).map((part) => part.trim());
+  return { start, end, ongoing: /present/i.test(end) };
+}
+
+export const experiences = Object.values(experienceItems.reduce((groups, experience) => {
+  const group = groups[experience.organization] ??= {
+    organization: experience.organization,
+    logo: resolveAsset(experience.logo),
+    roles: [],
+  };
+  group.roles.push({ ...experience, ...periodBounds(experience.period) });
+  return groups;
+}, {})).map((group) => {
+  const roles = [...group.roles].sort((a, b) => Number(b.ongoing) - Number(a.ongoing) || b.start.localeCompare(a.start));
+  const ongoing = roles.some((role) => role.ongoing);
+  const start = roles.reduce((min, role) => (role.start < min ? role.start : min), roles[0].start);
+  const end = ongoing ? "Present" : roles.reduce((max, role) => (role.end > max ? role.end : max), roles[0].end);
+  const latestStart = roles.reduce((max, role) => (role.start > max ? role.start : max), roles[0].start);
+  return {
+    ...group, roles, ongoing, start, end, latestStart,
+    period: start === end ? start : `${start} — ${end}`,
+    badge: ongoing ? "Now" : end.slice(0, 4),
+  };
+}).sort((a, b) => Number(b.ongoing) - Number(a.ongoing)
+  || (a.ongoing ? b.latestStart.localeCompare(a.latestStart) : b.end.localeCompare(a.end)));
 
 export const projects = projectItems.map((project) => ({
   ...project,

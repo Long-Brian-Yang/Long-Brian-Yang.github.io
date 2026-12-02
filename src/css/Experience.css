@@ -260,3 +260,12 @@
     .exp-period { text-align: center; }
     .exp-details { width: 100%; }
 }
+
+/* Multiple roles at one organization, newest first, on a small inner rail. */
+.exp-roles { list-style: none; margin: .55rem 0 0; padding: 0 0 0 .9rem; border-left: 2px solid var(--theme-color-pale); display: grid; gap: .6rem; }
+.exp-role-item { position: relative; }
+.exp-role-item::before { content: ""; position: absolute; left: calc(-.9rem - 5px); top: .45rem; width: 8px; height: 8px; border-radius: 50%; background: var(--theme-color-soft); }
+.exp-role-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem .8rem; align-items: baseline; }
+.exp-role-period { color: #797d88; font-size: .74rem; font-variant-numeric: tabular-nums; }
+.exp-roles .exp-details { margin-top: .2rem; }
+.timeline-item.is-ongoing .timeline-year { color: var(--theme-color); font-weight: 600; }

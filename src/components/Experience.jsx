@@ -128,9 +128,12 @@ export default function Experience() {
     <section className="experience" id="experience">
       <div className="card-title">Experience</div>
       <div className="timeline-container" ref={timelineRef}>
-        {experiences.map((experience) => (
-          <article className="timeline-item" key={`${experience.organization}-${experience.role}-${experience.period}`}>
-            <div className="timeline-year">{experience.period.slice(0, 4)}</div>
+        {experiences.map((experience) => {
+          const single = experience.roles.length === 1;
+          const [first] = experience.roles;
+          return (
+          <article className={`timeline-item${experience.ongoing ? " is-ongoing" : ""}`} key={experience.organization}>
+            <div className="timeline-year">{experience.badge}</div>
             <div className="timeline-content">
               <div className="org-logo-container">
                 <img className="org-logo" src={experience.logo} alt={`${experience.organization} logo`} />
@@ -139,24 +142,47 @@ export default function Experience() {
                 <div className="timeline-header">
                   <div className="exp-organization">
                     <div className="exp-organization-name">{experience.organization}</div>
-                    <div className="exp-role">{experience.role}</div>
+                    {single && <div className="exp-role">{first.role}</div>}
                   </div>
                   <div className="exp-period">
                     <div>{experience.period}</div>
-                    <div className="exp-location">{experience.location}</div>
+                    {single && <div className="exp-location">{first.location}</div>}
                   </div>
                 </div>
-                <ul className="exp-details">
-                  {experience.details.map((detail) => (
-                    <li key={detail.label}>
-                      <span><span className="exp-project-name">{detail.label}</span> {detail.text}</span>
-                    </li>
-                  ))}
-                </ul>
+                {single ? (
+                  <ul className="exp-details">
+                    {first.details.map((detail) => (
+                      <li key={detail.label}>
+                        <span><span className="exp-project-name">{detail.label}</span> {detail.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <ol className="exp-roles">
+                    {experience.roles.map((role) => (
+                      <li className="exp-role-item" key={`${role.role}-${role.period}`}>
+                        <div className="exp-role-header">
+                          <span className="exp-role">{role.role}</span>
+                          <span className="exp-role-period">{role.period}{role.location ? ` · ${role.location}` : ""}</span>
+                        </div>
+                        {role.details.length > 0 && (
+                          <ul className="exp-details">
+                            {role.details.map((detail) => (
+                              <li key={detail.label}>
+                                <span><span className="exp-project-name">{detail.label}</span> {detail.text}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </li>
+                    ))}
+                  </ol>
+                )}
               </div>
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
