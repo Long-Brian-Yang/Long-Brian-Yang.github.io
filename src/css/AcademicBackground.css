@@ -35,8 +35,8 @@
 }
 
 .school-emblem.has-logo { width: 38px; height: 38px; }
-.school-emblem.has-logo img { width: 100%; height: 100%; object-fit: contain; }
+.school-emblem.has-logo img { display: block; width: 38px; height: 38px; object-fit: contain; }
 @media (max-width: 720px) {
   .education-path .academic-item { grid-template-columns: 32px minmax(0,1fr); }
-  .school-emblem.has-logo { width: 32px; height: 32px; }
+  .school-emblem.has-logo, .school-emblem.has-logo img { width: 32px; height: 32px; }
 }
