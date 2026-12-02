@@ -2,9 +2,11 @@ import { education, awards, isSectionVisible } from "../siteConfig";
 import { Landmark, Trophy } from "lucide-react";
 import "../css/AcademicBackground.css";
 
-export default function AcademicBackground() {
+export default function AcademicBackground({ section }) {
+  const showEducation = !section || section === "education";
+  const showAwards = !section || section === "awards";
   return <>
-    {isSectionVisible(education) && <section className="academic-section" id="education" aria-labelledby="education-heading">
+    {showEducation && isSectionVisible(education) && <section className="academic-section" id="education" aria-labelledby="education-heading">
       <h2 className="card-title" id="education-heading">Education</h2>
       <ul className="academic-list education-path">
         {education.items.map((item, index) => <li className="academic-item" key={`${item.institution}-${index}`}>
@@ -19,7 +21,7 @@ export default function AcademicBackground() {
         </li>)}
       </ul>
     </section>}
-    {isSectionVisible(awards) && <section className="academic-section" id="awards" aria-labelledby="awards-heading">
+    {showAwards && isSectionVisible(awards) && <section className="academic-section" id="awards" aria-labelledby="awards-heading">
       <h2 className="card-title" id="awards-heading">Selected Awards</h2>
         <ul className="academic-list awards-list">
         {awards.items.map((item, index) => <li className="academic-item" key={`${item.title}-${index}`}>

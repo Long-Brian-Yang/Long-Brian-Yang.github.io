@@ -23,8 +23,9 @@ function App() {
                         <About />
                         <News />
                         <Publications />
+                        <AcademicBackground section="education" />
                         <Experience />
-                        <AcademicBackground />
+                        <AcademicBackground section="awards" />
                         <Projects />
                     </div>
                 </div>
