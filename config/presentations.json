@@ -66,6 +66,22 @@
     "scope": "Domestic"
   },
   {
+    "date": "2025.06",
+    "title": "Neural Network Potential-Based Molecular Dynamics Simulations Reveal the Mechanism of Proton Diffusion in Perovskite Oxides",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "SCCJ 2025 Spring Meeting (Society of Computer Chemistry, Japan)",
+    "format": "Poster",
+    "scope": "Domestic"
+  },
+  {
     "date": "2025.03",
     "title": "Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials",
     "authors": [
