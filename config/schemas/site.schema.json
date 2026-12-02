@@ -61,7 +61,7 @@
       }
     },
     "about": {
-      "type": "object", "additionalProperties": false, "required": ["paragraphs", "quote"],
+      "type": "object", "additionalProperties": false, "required": ["paragraphs"],
       "properties": {
         "paragraphs": { "type": "array", "items": { "$ref": "#/$defs/segments" } },
         "quote": { "type": "object", "additionalProperties": false, "required": ["text"], "properties": { "text": { "$ref": "#/$defs/text" }, "author": { "$ref": "#/$defs/text" } } }
