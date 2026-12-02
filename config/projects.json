@@ -8,10 +8,18 @@
     "link": "https://github.com/Long-Brian-Yang"
   },
   {
+    "title": "Neural Network Potential Model Overview",
+    "image": "assets/projects/nnp-overview.svg",
+    "meta": "Open Source",
+    "text": "A curated catalog of state-of-the-art neural network potential frameworks (M3GNet, CHGNet, MatterSim, SevenNet, MACE, ORB, OpenCatalystProject, DeepMD-kit) with example code that is automatically validated by CI pipelines.",
+    "action": "github",
+    "link": "https://github.com/ishikawa-group/neural_network_potentials"
+  },
+  {
     "title": "High-Throughput Thermodynamic Stability Screening",
     "image": "assets/projects/stability.svg",
     "meta": "Materials Discovery",
-    "text": "Energy-above-hull and formation-energy workflows to screen candidate materials for phase stability under different conditions, developed during the Fujitsu research internship.",
+    "text": "Toolkits for energy-above-hull analysis, grand-potential phase diagrams under H/O/CO₂ conditions, and bandgap/hydration-energy calculations with Materials Project integration, built with Fujitsu Research for high-throughput materials screening.",
     "action": "github",
     "link": "https://github.com/Long-Brian-Yang"
   },

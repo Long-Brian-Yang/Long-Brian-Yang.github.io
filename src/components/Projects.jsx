@@ -23,6 +23,7 @@ const metaIcons = {
   "Materials Simulation": Atom,
   "Materials Discovery": Layers,
   "Web App": Globe,
+  "Open Source": FaGithub,
 };
 
 function ProjectMedia({ project }) {
