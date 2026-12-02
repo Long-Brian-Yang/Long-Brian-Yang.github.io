@@ -1,7 +1,7 @@
 [
   {
     "date": "2026.09",
-    "title": "Termination-Dependent Surface Proton Diffusion Dynamics on Y-Doped BaZrO₃ Revealed by Machine Learning-Based Molecular Dynamics",
+    "title": "Termination-Dependent Surface Proton Diffusion Dynamics on Y-Doped BaZrO₃ Revealed by Machine-Learning-Based Molecular Dynamics",
     "authors": [
       {
         "text": "L. Yang",
@@ -14,7 +14,8 @@
     "event": "138th CatSJ Meeting (Catalysis Society of Japan)",
     "format": "Oral",
     "scope": "Domestic",
-    "location": "Kumamoto"
+    "location": "Kumamoto University, Kumamoto",
+    "link": "https://catsj138.infotecs.jp/program_detail/"
   },
   {
     "date": "2026.08",
@@ -31,7 +32,7 @@
     "event": "10th Tokyo Conference on Advanced Catalytic Science and Technology (TOCAT10)",
     "location": "Waseda University, Tokyo",
     "scope": "International",
-    "link": "https://tocat.catsj.jp/10",
+    "link": "https://pub.confit.atlas.jp/en/event/tocat10/presentation/TH-07",
     "format": "Poster"
   },
   {
@@ -49,7 +50,8 @@
     "event": "SCEJ 91st Annual Meeting",
     "location": "Kyoto University, Kyoto",
     "scope": "Domestic",
-    "format": "Poster"
+    "format": "Poster",
+    "link": "https://www4.scej.org/meeting/91a/prog/room_PD.html"
   },
   {
     "date": "2026.03",
@@ -66,7 +68,8 @@
     "event": "137th CatSJ Meeting (Catalysis Society of Japan)",
     "location": "Institute of Science Tokyo, Tokyo",
     "format": "Poster",
-    "scope": "Domestic"
+    "scope": "Domestic",
+    "link": "https://catsj137.infotecs.jp/program_detail/"
   },
   {
     "date": "2025.06",
@@ -82,7 +85,9 @@
     ],
     "event": "SCCJ 2025 Spring Meeting (Society of Computer Chemistry, Japan)",
     "format": "Poster",
-    "scope": "Domestic"
+    "scope": "Domestic",
+    "location": "Institute of Science Tokyo, Tokyo",
+    "link": "https://www.sccj.net/events/nenkai/2025sp/program.html"
   },
   {
     "date": "2025.03",
