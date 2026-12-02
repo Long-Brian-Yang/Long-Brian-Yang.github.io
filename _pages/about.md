@@ -17,11 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-# 🖋 About Me
+# About Me
 
 My research interests include computational chemistry, materials science, and machine learning. Specifically, I focus on accelerating molecular dynamics simulations using neural network potentials (NNPs) and exploring novel materials for energy applications. I am passionate about leveraging machine learning to solve complex problems in materials discovery and optimization. My academic journey has been enriched by hands-on experience in research projects that bridge advanced computational techniques with real-world applications.
 
-# 📖 Education
+# Education
 
 - _2024.04 - Present_, **Master of Science in Computer Science and Energy**
   Tokyo Institute of Technology (TokyoTech), Tokyo, Japan
@@ -30,23 +30,11 @@ My research interests include computational chemistry, materials science, and ma
   China University of Petroleum, Beijing, China
   - **Research Keywords**: lung nodule segmentation, medical imaging, deep learning, big data analysis, statistical modeling.
 
-# 🔥 News
+# News
 
-<!-- - _2025.01_: 🎉 Participating in a JST-funded project on materials discovery at TokyoTech. -->
+# Publications
 
-<!-- - _2025.03_: 🎤 **Presentation at SCEJ 90th Annual Meeting**
-  - I will present my research on **"Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials"** at the **Society of Chemical Engineers, Japan (SCEJ) 90th Annual Meeting**, held at **Katsushika Campus, Tokyo University of Science**, on **March 13, 2025**.
-  - [Conference Program](https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long) -->
-
-# 📝 Publications
-
-<!-- *(If you have no publications yet, this section can remain empty or include ongoing work. Example below:)*
-- *Under Review*: "Accelerating Molecular Dynamics Simulations with Neural Network Potentials," submitted to *Computational Materials Science*.   -->
-
-# 💬 Conference and Workshop
-
-<!-- *(If you have given talks or lectures, list them here. Example below:)*
-- _2024.12_, "Neural Network Potentials in Material Discovery," invited talk at Tokyo Institute of Technology Research Forum. -->
+# Conference and Workshop
 
 - _2025.03.13_, **The Society of Chemical Engineers, Japan (SCEJ) 90th Annual Meeting**  
   **Title:** Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials  
@@ -56,7 +44,7 @@ My research interests include computational chemistry, materials science, and ma
   **Location:** Katsushika Campus, Tokyo University of Science  
   [Conference Program](https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long)
 
-# 🔬 Research Experience
+# Research Experience
 
 - _2024.05 - Present_, **Research Assistant**, Tokyo Institute of Technology
   <!-- - Working under Professor Ishikawa's guidance as part of a JST-funded project on material discovery.  -->
@@ -77,7 +65,7 @@ My research interests include computational chemistry, materials science, and ma
   - Preprocessed and visualized experimental data for predictive modeling.
   - Built a prototype system for energy factor analysis and presented findings at the university symposium.
 
-# 💻 Internships
+# Internships
 
 - _2024.09 - Present_, [Fujitsu](https://www.fujitsu.com/), Japan
   **Department:** Computing Research Institute
@@ -94,7 +82,7 @@ My research interests include computational chemistry, materials science, and ma
   - Integrated APIs to enable communication between government, volunteers, and hotels.
   - Led database design discussions and collaborated effectively in a cross-cultural team environment.
 
-# 🎖 Honors and Awards
+# Honors and Awards
 
 - _2024.11_, **Fujitsu Research Internship Certification**, successfully achieved certification for outstanding performance in the internship program.
 - _2024.05 - Present_, **Research Assistant**, Tokyo Institute of Technology
@@ -104,7 +92,7 @@ My research interests include computational chemistry, materials science, and ma
 - _2019.09_, **Second Prize**, Asia-Pacific Mathematical Modeling Contest
   - Recognized for analyzing regional economic vitality using Python, statistical methods, and machine learning.
 
-# 🛠 Skills
+# Skills
 
 ### **Programming Languages**
 
