@@ -3,12 +3,7 @@
   "title": "Ph.D. Candidate · Institute of Science Tokyo",
   "profileImage": "assets/profile.jpg",
   "brandLogo": "assets/brand-logo.svg",
-  "descriptions": [
-    {
-      "icon": "sparkles",
-      "text": "AI for Science"
-    }
-  ],
+  "descriptions": [],
   "primaryLinks": [
     {
       "label": "Ishikawa Group",
