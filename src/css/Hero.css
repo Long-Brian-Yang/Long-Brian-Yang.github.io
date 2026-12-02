@@ -95,3 +95,17 @@
     font-weight: normal;
     font-style: italic;
 }
+
+/* Name in theme color with a short accent rule above the title. */
+.meta-name {
+    color: var(--theme-color);
+}
+.meta-name::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin: .55rem auto .45rem;
+    border-radius: 2px;
+    background: var(--theme-color-soft);
+}

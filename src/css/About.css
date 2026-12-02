@@ -96,3 +96,14 @@
 .intro-text a:hover {
     color: var(--theme-color-pale);
 }
+
+/* Intro statement: soft card with a Science Blue accent bar. */
+.about .intro-text {
+    padding: 1rem 1.2rem;
+    border-left: 3px solid var(--theme-color);
+    border-radius: 0 10px 10px 0;
+    background: var(--theme-color-surface);
+    color: #3a3f4b;
+    line-height: 1.75;
+    text-align: left;
+}

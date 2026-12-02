@@ -138,3 +138,13 @@ nav a:hover {
 div {
   scroll-margin-top: 4rem;
 }
+
+/* Even breathing room between top-level sections. */
+.content-shell > section + section,
+.content-shell > section + .academic-section,
+.content-shell > .academic-section + section {
+  margin-top: 2.4rem;
+}
+.content-shell .card-title {
+  margin-bottom: .6rem;
+}
