@@ -105,7 +105,7 @@
         "date": { "$ref": "#/$defs/text" }, "title": { "$ref": "#/$defs/text" },
         "authors": { "$ref": "#/$defs/segments" }, "event": { "$ref": "#/$defs/text" },
         "location": { "type": "string" }, "format": { "enum": ["Oral", "Poster", "Talk"] },
-        "scope": { "enum": ["International", "Domestic"] }, "link": { "$ref": "#/$defs/link" }
+        "scope": { "enum": ["International", "Domestic"] }, "kind": { "enum": ["conference", "workshop"] }, "link": { "$ref": "#/$defs/link" }
       }
     } },
     "education": {

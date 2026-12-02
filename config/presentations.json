@@ -103,7 +103,8 @@
     ],
     "event": "SSS & ISE Interdisciplinary Matching Workshop 2025 Spring",
     "format": "Poster",
-    "scope": "Domestic"
+    "scope": "Domestic",
+    "kind": "workshop"
   },
   {
     "date": "2025.03",

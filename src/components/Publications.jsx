@@ -27,16 +27,17 @@ const publicationGroups = [
 ];
 
 const presentationScopes = [
-  { label: "International Conferences", scope: "International" },
-  { label: "Domestic Conferences", scope: "Domestic" },
+  { label: "International Conferences", match: (item) => item.kind !== "workshop" && item.scope === "International" },
+  { label: "Domestic Conferences", match: (item) => item.kind !== "workshop" && item.scope !== "International" },
+  { label: "Workshops", match: (item) => item.kind === "workshop" },
 ];
 
 function PresentationList() {
-  return presentationScopes.map(({ label, scope }) => {
-    const items = presentations.filter((item) => (item.scope || "Domestic") === scope);
+  return presentationScopes.map(({ label, match }) => {
+    const items = presentations.filter(match);
     if (!items.length) return null;
     return (
-      <div className="publication-group" key={scope}>
+      <div className="publication-group" key={label}>
         <h3 className="publication-group-title">{label}</h3>
         <ol className="presentation-list">
           {items.map((item) => (
