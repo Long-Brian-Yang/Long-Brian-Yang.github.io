@@ -49,29 +49,5 @@
     ],
     "link": "https://doi.org/10.1016/j.procs.2025.07.134",
     "citation": "Y. Majima, Y. Oyama, E. Ohta, L. Yang, A. Ishikawa, J. Otomo, and Y. Sakai, “Self-Supervised Learning by Element Shuffling for Material Property Prediction,” Procedia Computer Science, vol. 264, pp. 232–241, 2025, doi: 10.1016/j.procs.2025.07.134."
-  },
-  {
-    "id": "scej90-proton-nnp",
-    "image": "assets/publications/scej90.svg",
-    "title": "Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials",
-    "authors": [
-      {
-        "text": "L. Yang",
-        "strong": true
-      },
-      {
-        "text": " and A. Ishikawa"
-      }
-    ],
-    "venue": "SCEJ 90th '25",
-    "venueType": "conference",
-    "tags": [
-      "Proton Conduction",
-      "Molecular Dynamics",
-      "Neural Network Potentials"
-    ],
-    "link": "https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long",
-    "citation": "L. Yang and A. Ishikawa, “Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials,” The Society of Chemical Engineers, Japan (SCEJ) 90th Annual Meeting, PB201, Tokyo, 2025.",
-    "ccf": "Domestic"
   }
 ]

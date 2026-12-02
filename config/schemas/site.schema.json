@@ -99,6 +99,15 @@
         "action": { "enum": ["app", "github", "demo"] }, "link": { "$ref": "#/$defs/link" }
       }
     } },
+    "presentations": { "type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["date", "title", "authors", "event"],
+      "properties": {
+        "date": { "$ref": "#/$defs/text" }, "title": { "$ref": "#/$defs/text" },
+        "authors": { "$ref": "#/$defs/segments" }, "event": { "$ref": "#/$defs/text" },
+        "location": { "type": "string" }, "format": { "enum": ["Oral", "Poster", "Talk"] },
+        "scope": { "enum": ["International", "Domestic"] }, "link": { "$ref": "#/$defs/link" }
+      }
+    } },
     "education": {
       "type": "object", "additionalProperties": false, "required": ["enabled", "items"],
       "properties": { "enabled": { "type": "boolean" }, "items": { "type": "array", "items": {

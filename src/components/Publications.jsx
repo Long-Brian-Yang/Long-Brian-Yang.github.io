@@ -1,7 +1,7 @@
 import React, { lazy, Suspense, useEffect, useState } from "react";
 import { AiOutlineCheck, AiOutlineCopy, AiOutlineFileText } from "react-icons/ai";
 import "../css/Publications.css";
-import { publications } from "../siteConfig";
+import { presentations, publications } from "../siteConfig";
 import { fetchScholarCitations, resolveCitationCount } from "../utils/scholarCitations";
 
 const loadPublicationPreview = () => import("./PublicationPreview");
@@ -22,9 +22,37 @@ function copyText(text) {
 
 const publicationGroups = [
   { label: "Journal Articles", types: ["journal"] },
-  { label: "Conference & Workshop Papers", types: ["conference", "workshop"] },
+  { label: "Conference Papers", types: ["conference", "workshop"] },
   { label: "Preprints", types: ["preprint"] },
 ];
+
+function PresentationList() {
+  if (!presentations.length) return null;
+  return (
+    <div className="publication-group">
+      <h3 className="publication-group-title">Conference Presentations</h3>
+      <ol className="presentation-list">
+        {presentations.map((item) => (
+          <li className="presentation-item" key={`${item.date}-${item.event}`}>
+            <span className="presentation-date">{item.date}</span>
+            <div className="presentation-body">
+              <div className="presentation-title">{item.link
+                ? <a href={item.link} target="_blank" rel="noreferrer">{item.title}</a>
+                : item.title}</div>
+              <div className="presentation-authors">{item.authors.map((author, index) => author.strong ? <strong key={index}>{author.text}</strong> : <React.Fragment key={index}>{author.text}</React.Fragment>)}</div>
+              <div className="presentation-meta">
+                <span className="presentation-event">{item.event}</span>
+                {item.location && <span>{item.location}</span>}
+                {item.format && <span className="presentation-chip">{item.format}</span>}
+                {item.scope && <span className={`presentation-chip is-${item.scope.toLowerCase()}`}>{item.scope}</span>}
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
 
 export default function Publications() {
   const [copiedPaper, setCopiedPaper] = useState("");
@@ -111,6 +139,7 @@ export default function Publications() {
       </div>
         );
       })}
+      <PresentationList />
       {abstractPaper && <Suspense fallback={null}><PublicationPreview paper={abstractPaper} papers={publications} onChange={setAbstractPaper} onClose={() => setAbstractPaper(null)} onCopy={copyCitation} copied={copiedPaper} /></Suspense>}
     </section>
   );

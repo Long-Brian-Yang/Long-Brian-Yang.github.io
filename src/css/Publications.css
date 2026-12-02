@@ -558,3 +558,21 @@
     padding-left: 10px;
     border-left: 3px solid var(--theme-color-soft);
 }
+
+/* Conference presentations: compact text rows, no images. */
+.presentation-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.presentation-item { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .75rem; padding: .6rem 0; border-bottom: 1px dashed var(--theme-color-pale); }
+.presentation-item:last-child { border-bottom: 0; }
+.presentation-date { color: #797d88; font-size: .76rem; font-variant-numeric: tabular-nums; padding-top: .1rem; }
+.presentation-title { color: #30323b; font-size: .88rem; font-weight: 600; line-height: 1.5; }
+.presentation-title a { color: inherit; text-decoration: none; }
+.presentation-title a:hover { color: var(--theme-text-color); text-decoration: underline; }
+.presentation-authors { margin-top: .15rem; color: #626775; font-size: .8rem; }
+.presentation-authors strong { color: var(--theme-text-color); }
+.presentation-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; margin-top: .2rem; color: #797d88; font-size: .76rem; }
+.presentation-event { color: #4a4f5c; font-style: italic; }
+.presentation-chip { padding: 0 .45rem; border: 1px solid var(--theme-color-pale); border-radius: 9999px; color: var(--theme-text-color); font-size: .7rem; line-height: 1.5; }
+.presentation-chip.is-international { background: var(--theme-color); border-color: var(--theme-color); color: #fff; }
+@media (max-width: 720px) {
+  .presentation-item { grid-template-columns: 1fr; gap: .15rem; }
+}

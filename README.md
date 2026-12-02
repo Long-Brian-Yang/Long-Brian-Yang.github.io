@@ -23,14 +23,14 @@ All content lives in `config/`; no React code needs to change.
 | Name, title, photo, social links | `config/hero.json` |
 | Bio paragraph and quote | `config/about.json` |
 | News | `config/news.json` |
-| Publications (grouped by `venueType`: `journal`, `conference`/`workshop`, `preprint`) | `config/publications.json` |
+| Publications with image cards (grouped by `venueType`: `journal`, `conference`/`workshop`, `preprint`) | `config/publications.json` |
+| Conference presentations (compact text list; `scope`: International/Domestic, `format`: Oral/Poster/Talk) | `config/presentations.json` |
 | Experience | `config/experience.json` |
 | Education / Awards | `config/education.json`, `config/awards.json` |
 | Projects | `config/projects.json` |
 | Theme colors (Science Tokyo "Science Blue" #1c3177) | `config/theme.jsonc` |
 
 Images and logos go in `src/assets/` and are referenced as `assets/...`.
-For a conference entry, set `"ccf": "International"` or `"ccf": "Domestic"` to show a badge.
 
 Check edits with:
 

@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2026.09",
+    "title": "Termination-Dependent Surface Proton Diffusion Dynamics on Y-Doped BaZrO₃ Revealed by Machine Learning-Based Molecular Dynamics",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "138th CatSJ Meeting (Catalysis Society of Japan)",
+    "format": "Oral",
+    "scope": "Domestic"
+  },
+  {
+    "date": "2026.08",
+    "title": "Neural Network Potential-Based Molecular Dynamics Simulations Reveal the Mechanism of Proton Diffusion in Perovskite Oxides",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "10th Tokyo Conference on Advanced Catalytic Science and Technology (TOCAT10)",
+    "location": "Waseda University, Tokyo",
+    "scope": "International",
+    "link": "https://tocat.catsj.jp/10"
+  },
+  {
+    "date": "2026.03",
+    "title": "Machine Learning Interatomic Potentials Reveal Surface Proton Diffusion on Perovskite Oxides",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "SCEJ 91st Annual Meeting",
+    "location": "Kyoto University, Kyoto",
+    "scope": "Domestic"
+  },
+  {
+    "date": "2026.03",
+    "title": "Neural Network Potential-Based Molecular Dynamics Simulations Reveal the Mechanism of Proton Diffusion in Perovskite Oxides",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "137th CatSJ Meeting (Catalysis Society of Japan)",
+    "location": "Institute of Science Tokyo, Tokyo",
+    "format": "Poster",
+    "scope": "Domestic"
+  },
+  {
+    "date": "2025.03",
+    "title": "Molecular Dynamics Simulation of Proton Diffusion in Perovskite Oxides Using Neural Network Potentials",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "SCEJ 90th Annual Meeting",
+    "location": "Tokyo University of Science, Tokyo",
+    "format": "Poster",
+    "scope": "Domestic",
+    "link": "https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long"
+  }
+]
