@@ -4,12 +4,7 @@
   "profileImage": "assets/profile.jpg",
   "brandLogo": "assets/brand-logo.svg",
   "descriptions": [],
-  "primaryLinks": [
-    {
-      "label": "Ishikawa Group",
-      "url": "https://github.com/ishikawa-group"
-    }
-  ],
+  "primaryLinks": [],
   "socialLinks": [
     {
       "label": "Email",
