@@ -265,3 +265,8 @@
 .exp-role-period { color: #797d88; font-size: .74rem; font-variant-numeric: tabular-nums; }
 .exp-roles .exp-details { margin-top: .2rem; }
 .timeline-item.is-ongoing .timeline-year { color: var(--theme-color); font-weight: 600; }
+
+/* LinkedIn-style: role title bold on top, company below; grouped cards keep company on top. */
+.exp-title { color: #242424; font-size: 1rem; font-weight: 700; line-height: 1.4; }
+.exp-title-sub { font-size: .88rem; font-weight: 650; }
+.exp-company { margin-top: .1rem; color: #4a4f5c; font-size: .85rem; }

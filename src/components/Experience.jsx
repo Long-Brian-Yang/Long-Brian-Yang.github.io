@@ -71,11 +71,13 @@ export default function Experience() {
               <div className="exp-container">
                 <div className="timeline-header">
                   <div className="exp-organization">
-                    <div className="exp-organization-name">{experience.organization}</div>
-                    {single && <div className="exp-role">{first.role}</div>}
+                    {single ? <>
+                      <div className="exp-title">{first.role}</div>
+                      <div className="exp-company">{experience.organization}{first.employmentType ? ` · ${first.employmentType}` : ""}</div>
+                    </> : <div className="exp-organization-name">{experience.organization}</div>}
                   </div>
                   <div className="exp-period">
-                    <div>{experience.period}</div>
+                    <div>{single ? first.periodLabel : experience.periodLabel.split(" · ")[1]}</div>
                     {single && <div className="exp-location">{first.location}</div>}
                   </div>
                 </div>
@@ -92,8 +94,8 @@ export default function Experience() {
                     {experience.roles.map((role) => (
                       <li className="exp-role-item" key={`${role.role}-${role.period}`}>
                         <div className="exp-role-header">
-                          <span className="exp-role">{role.role}</span>
-                          <span className="exp-role-period">{role.period}{role.location ? ` · ${role.location}` : ""}</span>
+                          <span className="exp-title exp-title-sub">{role.role}</span>
+                          <span className="exp-role-period">{[role.employmentType, role.periodLabel, role.location].filter(Boolean).join(" · ")}</span>
                         </div>
                         {role.details.length > 0 && (
                           <ul className="exp-details">

@@ -68,6 +68,28 @@ export const publications = publicationItems.map((publication) => ({
 
 // Experience entries are written one role per item; the page groups roles by
 // organization (like LinkedIn) and lists ongoing positions first.
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const today = new Date();
+function toMonthIndex(value) {
+  if (/present/i.test(value)) return today.getFullYear() * 12 + today.getMonth();
+  const [year, month = "1"] = value.split(".");
+  return Number(year) * 12 + Number(month) - 1;
+}
+function formatMonth(value) {
+  if (/present/i.test(value)) return "Present";
+  const [year, month] = value.split(".");
+  return month ? `${MONTHS[Number(month) - 1]} ${year}` : year;
+}
+// LinkedIn-style label, e.g. "Mar 2025 - Present · 1 yr 10 mos".
+export function periodLabel(start, end) {
+  const months = toMonthIndex(end) - toMonthIndex(start) + 1;
+  const years = Math.floor(months / 12);
+  const rest = months % 12;
+  const length = [years && `${years} yr${years > 1 ? "s" : ""}`, rest && `${rest} mo${rest > 1 ? "s" : ""}`].filter(Boolean).join(" ");
+  const range = start === end ? formatMonth(start) : `${formatMonth(start)} - ${formatMonth(end)}`;
+  return `${range} · ${length}`;
+}
+
 function periodBounds(period) {
   const [start, end = start] = period.split(/\s*[—–-]\s*/).map((part) => part.trim());
   return { start, end, ongoing: /present/i.test(end) };
@@ -79,10 +101,11 @@ export const experiences = Object.values(experienceItems.reduce((groups, experie
     logo: resolveAsset(experience.logo),
     roles: [],
   };
-  group.roles.push({ ...experience, ...periodBounds(experience.period) });
+  const bounds = periodBounds(experience.period);
+  group.roles.push({ ...experience, ...bounds, periodLabel: periodLabel(bounds.start, bounds.end) });
   return groups;
 }, {})).map((group) => {
-  const roles = [...group.roles].sort((a, b) => Number(b.ongoing) - Number(a.ongoing) || b.start.localeCompare(a.start));
+  const roles = [...group.roles].sort((a, b) => Number(b.ongoing) - Number(a.ongoing) || (a.ongoing ? 0 : toMonthIndex(b.end) - toMonthIndex(a.end)));
   const ongoing = roles.some((role) => role.ongoing);
   const start = roles.reduce((min, role) => (role.start < min ? role.start : min), roles[0].start);
   const end = ongoing ? "Present" : roles.reduce((max, role) => (role.end > max ? role.end : max), roles[0].end);
@@ -90,6 +113,7 @@ export const experiences = Object.values(experienceItems.reduce((groups, experie
   return {
     ...group, roles, ongoing, start, end, latestStart,
     period: start === end ? start : `${start} — ${end}`,
+    periodLabel: periodLabel(start, end),
     badge: ongoing ? "Now" : end.slice(0, 4),
   };
 }).sort((a, b) => Number(b.ongoing) - Number(a.ongoing)
