@@ -108,7 +108,7 @@
     "event": "INNS Workshop on Deep Learning Innovations and Applications (DLIA), IJCNN 2025",
     "location": "Online",
     "scope": "International",
-    "link": "https://doi.org/10.1016/j.procs.2025.07.134",
+    "link": "https://2025.ijcnn.org/program/workshops",
     "format": "Oral"
   },
   {
@@ -144,7 +144,9 @@
     "event": "SSS & ISE Interdisciplinary Matching Workshop 2025 Spring",
     "format": "Poster",
     "scope": "Domestic",
-    "kind": "workshop"
+    "kind": "workshop",
+    "link": "https://www.isct.ac.jp/en/news/cb744pkejnup/",
+    "location": "Institute of Science Tokyo, Tokyo"
   },
   {
     "date": "2025.03",
