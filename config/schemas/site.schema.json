@@ -77,7 +77,7 @@
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
         "title": { "$ref": "#/$defs/text" }, "image": { "$ref": "#/$defs/asset" }, "abstract": { "type": "string" },
-        "authors": { "$ref": "#/$defs/segments" }, "venue": { "$ref": "#/$defs/text" },
+        "authors": { "$ref": "#/$defs/segments" }, "venue": { "$ref": "#/$defs/text" }, "journal": { "type": "string" },
         "venueType": { "enum": ["conference", "journal", "preprint", "workshop"] }, "ccf": { "$ref": "#/$defs/text" },
         "tags": { "type": "array", "items": { "$ref": "#/$defs/text" } },
         "link": { "$ref": "#/$defs/link" }, "pdfUrl": { "type": "string", "pattern": "^https?://", "description": "Optional CORS-enabled remote PDF URL for the paper reader." }, "citation": { "$ref": "#/$defs/text" },
