@@ -10,8 +10,7 @@
         "label": "Type:",
         "text": "Industrial R&D internship."
       }
-    ],
-    "employmentType": "Internship"
+    ]
   },
   {
     "organization": "Institute of Science Tokyo",
@@ -24,8 +23,7 @@
         "label": "Scope:",
         "text": "Research and development on materials science using machine learning potentials."
       }
-    ],
-    "employmentType": "Contract"
+    ]
   },
   {
     "organization": "Institute of Science Tokyo",
@@ -55,8 +53,7 @@
         "label": "Recognition:",
         "text": "Fujitsu Research Internship 2024 certificate of completion."
       }
-    ],
-    "employmentType": "Internship"
+    ]
   },
   {
     "organization": "Rakuten",
@@ -69,8 +66,7 @@
         "label": "Skills:",
         "text": "Python, SQLite."
       }
-    ],
-    "employmentType": "Internship"
+    ]
   },
   {
     "organization": "Fujitsu Research",
@@ -96,8 +92,7 @@
         "label": "Project:",
         "text": "Development of next-generation fuel cell systems using innovative materials."
       }
-    ],
-    "employmentType": "Contract"
+    ]
   },
   {
     "organization": "Tokyo Institute of Technology",
@@ -110,8 +105,7 @@
         "label": "Skills:",
         "text": "DFT, machine learning."
       }
-    ],
-    "employmentType": "Contract"
+    ]
   },
   {
     "organization": "China University of Petroleum",
@@ -124,8 +118,7 @@
         "label": "Skills:",
         "text": "Computer vision, medical imaging."
       }
-    ],
-    "employmentType": "Contract"
+    ]
   },
   {
     "organization": "Xiaomi Technology",
@@ -133,8 +126,7 @@
     "period": "2021.06 — 2021.09",
     "location": "Beijing, China · Hybrid",
     "role": "Software Development Engineer Intern",
-    "details": [],
-    "employmentType": "Internship"
+    "details": []
   },
   {
     "organization": "China Mobile International",
@@ -142,8 +134,7 @@
     "period": "2020.07",
     "location": "Hybrid",
     "role": "Data Scientist Intern",
-    "details": [],
-    "employmentType": "Internship"
+    "details": []
   },
   {
     "organization": "China University of Petroleum",
@@ -151,7 +142,6 @@
     "period": "2019.06",
     "location": "Beijing, China · On-site",
     "role": "Project Intern",
-    "details": [],
-    "employmentType": "Part-time"
+    "details": []
   }
 ]
