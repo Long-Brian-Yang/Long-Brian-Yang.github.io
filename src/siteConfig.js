@@ -90,6 +90,17 @@ export function periodLabel(start, end) {
   return `${range} · ${length}`;
 }
 
+// Total months actually held across roles (overlaps counted once, gaps excluded).
+function tenureLabel(roles) {
+  const months = new Set();
+  roles.forEach((role) => {
+    for (let m = toMonthIndex(role.start); m <= toMonthIndex(role.end); m += 1) months.add(m);
+  });
+  const years = Math.floor(months.size / 12);
+  const rest = months.size % 12;
+  return [years && `${years} yr${years > 1 ? "s" : ""}`, rest && `${rest} mo${rest > 1 ? "s" : ""}`].filter(Boolean).join(" ");
+}
+
 function periodBounds(period) {
   const [start, end = start] = period.split(/\s*[—–-]\s*/).map((part) => part.trim());
   return { start, end, ongoing: /present/i.test(end) };
@@ -114,6 +125,7 @@ export const experiences = Object.values(experienceItems.reduce((groups, experie
     ...group, roles, ongoing, start, end, latestStart,
     period: start === end ? start : `${start} — ${end}`,
     periodLabel: periodLabel(start, end),
+    tenureLabel: tenureLabel(roles),
     badge: ongoing ? "Now" : end.slice(0, 4),
   };
 }).sort((a, b) => Number(b.ongoing) - Number(a.ongoing)

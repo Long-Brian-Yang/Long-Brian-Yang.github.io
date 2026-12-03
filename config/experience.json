@@ -13,12 +13,7 @@
     "period": "2025.03 — Present",
     "location": "Tokyo, Japan",
     "role": "Research Assistant",
-    "details": [
-      {
-        "label": "Scope:",
-        "text": "Research and development on materials science using machine learning potentials."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Institute of Science Tokyo",
@@ -26,12 +21,7 @@
     "period": "2025.04 — Present",
     "location": "Tokyo, Japan",
     "role": "TAC-MI Fellow",
-    "details": [
-      {
-        "label": "Program:",
-        "text": "Academy for Convergence of Materials and Informatics (TAC-MI), Graduate Major in Materials and Information Sciences."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Fujitsu Research",
@@ -39,16 +29,7 @@
     "period": "2024.09 — 2024.10",
     "location": "Tokyo, Japan",
     "role": "Research and Development Intern",
-    "details": [
-      {
-        "label": "Skills:",
-        "text": "DFT, materials science."
-      },
-      {
-        "label": "Recognition:",
-        "text": "Fujitsu Research Internship 2024 certificate of completion."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Rakuten",
@@ -56,12 +37,7 @@
     "period": "2024.08",
     "location": "Japan",
     "role": "Application Engineer Intern",
-    "details": [
-      {
-        "label": "Skills:",
-        "text": "Python, SQLite."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Fujitsu Research",
@@ -69,12 +45,7 @@
     "period": "2024.06 — 2025.05",
     "location": "Japan",
     "role": "Research Collaborator",
-    "details": [
-      {
-        "label": "Output:",
-        "text": "Self-Supervised Learning by Element Shuffling for Material Property Prediction — peer-reviewed paper (Procedia Computer Science, 2025), presented at the INNS Workshop on Deep Learning Innovations and Applications (INNS DLIA)."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Japan Science and Technology Agency (JST)",
@@ -82,12 +53,7 @@
     "period": "2024.04 — Present",
     "location": "Tokyo, Japan",
     "role": "Research Assistant",
-    "details": [
-      {
-        "label": "Project:",
-        "text": "Development of next-generation fuel cell systems using innovative materials."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Tokyo Institute of Technology",
@@ -95,12 +61,7 @@
     "period": "2024.04 — 2025.03",
     "location": "Tokyo, Japan",
     "role": "Research Assistant",
-    "details": [
-      {
-        "label": "Skills:",
-        "text": "DFT, machine learning."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "China University of Petroleum",
@@ -108,12 +69,7 @@
     "period": "2021.12 — 2022.04",
     "location": "Beijing, China",
     "role": "Research Assistant",
-    "details": [
-      {
-        "label": "Skills:",
-        "text": "Computer vision, medical imaging."
-      }
-    ]
+    "details": []
   },
   {
     "organization": "Xiaomi Technology",

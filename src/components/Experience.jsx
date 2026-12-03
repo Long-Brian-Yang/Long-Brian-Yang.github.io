@@ -77,11 +77,11 @@ export default function Experience() {
                     </> : <div className="exp-organization-name">{experience.organization}</div>}
                   </div>
                   <div className="exp-period">
-                    <div>{single ? first.periodLabel : experience.periodLabel.split(" · ")[1]}</div>
+                    <div>{single ? first.periodLabel : experience.tenureLabel}</div>
                     {single && <div className="exp-location">{first.location}</div>}
                   </div>
                 </div>
-                {single ? (
+                {single ? first.details.length > 0 && (
                   <ul className="exp-details">
                     {first.details.map((detail) => (
                       <li key={detail.label}>
