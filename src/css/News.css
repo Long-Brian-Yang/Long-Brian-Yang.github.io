@@ -52,3 +52,6 @@
     cursor: pointer;
     transition: color 0.2s;
 }
+
+/* Emphasis in news stays dark and upright; blue is reserved for links and accents. */
+.news-content strong { color: #242424; font-weight: 600; font-style: normal; }
