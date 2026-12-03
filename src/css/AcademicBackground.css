@@ -40,3 +40,23 @@
   .education-path .academic-item { grid-template-columns: 32px minmax(0,1fr); }
   .school-emblem.has-logo, .school-emblem.has-logo img { width: 32px; height: 32px; }
 }
+
+/* Education cards share the Experience card look (LinkedIn-style). */
+.education-path { display: grid; gap: .8rem; }
+.edu-card { display: flex; gap: 1rem; padding: 1rem; border: 1px solid #e9eaf1; border-radius: 10px; background: #fff; box-shadow: 0 4px 16px rgba(36, 36, 36, 0.035); font-size: .8rem; }
+.edu-logo { flex: 0 0 auto; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--theme-color-soft); }
+.edu-logo img { width: 2.4rem; height: 2.4rem; object-fit: contain; display: block; }
+.edu-logo svg { width: 1.4rem; height: 1.4rem; }
+.edu-body { flex: 1 1 auto; min-width: 0; }
+.edu-header { display: flex; justify-content: space-between; gap: .75rem; align-items: flex-start; }
+.edu-main { min-width: 0; }
+.edu-title { margin: 0; color: #242424; font-size: 1rem; font-weight: 700; line-height: 1.4; }
+.edu-degree { margin-top: .1rem; color: #4a4f5c; font-size: .85rem; }
+.edu-when { flex: 0 0 auto; text-align: right; color: #888; font-size: .8rem; white-space: nowrap; }
+.edu-location { color: #acacac; font-size: .7rem; }
+.edu-description { margin: .5rem 0 0; color: #242424; font-size: .8rem; line-height: 1.6; text-align: left; }
+@media (max-width: 720px) {
+  .edu-card { flex-direction: column; align-items: center; text-align: center; }
+  .edu-header { flex-direction: column; align-items: center; }
+  .edu-when { text-align: center; }
+}

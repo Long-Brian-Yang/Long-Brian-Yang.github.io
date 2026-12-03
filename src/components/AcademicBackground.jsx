@@ -9,15 +9,21 @@ export default function AcademicBackground({ section }) {
     {showEducation && isSectionVisible(education) && <section className="academic-section" id="education" aria-labelledby="education-heading">
       <h2 className="card-title" id="education-heading">Education</h2>
       <ul className="academic-list education-path">
-        {education.items.map((item, index) => <li className="academic-item" key={`${item.institution}-${index}`}>
-          <span className={`school-emblem${item.logo ? " has-logo" : ""}`} aria-hidden="true">{item.logo ? <img src={item.logo} alt="" /> : <Landmark />}</span>
-          <div className="academic-details">
-            <div className="academic-item-heading"><h3>{item.institution}</h3></div>
-            <div className="education-meta">{item.degree && <span className="education-degree">{item.degree}</span>}{item.period && <span className="education-period">{item.period}</span>}</div>
-            {item.field && <p className="academic-subtitle">{item.field}</p>}
-            {item.description && <p className="academic-description">{item.description}</p>}
+        {education.items.map((item, index) => <li className="edu-card" key={`${item.institution}-${index}`}>
+          <span className="edu-logo" aria-hidden="true">{item.logo ? <img src={item.logo} alt="" /> : <Landmark />}</span>
+          <div className="edu-body">
+            <div className="edu-header">
+              <div className="edu-main">
+                <h3 className="edu-title">{item.institution}</h3>
+                {(item.degree || item.field) && <div className="edu-degree">{[item.degree, item.field].filter(Boolean).join(", ")}</div>}
+              </div>
+              <div className="edu-when">
+                {item.period && <div>{item.period}</div>}
+                {item.location && <div className="edu-location">{item.location}</div>}
+              </div>
+            </div>
+            {item.description && <p className="edu-description">{item.description}</p>}
           </div>
-          {item.location && <span className="academic-location">{item.location}</span>}
         </li>)}
       </ul>
     </section>}
