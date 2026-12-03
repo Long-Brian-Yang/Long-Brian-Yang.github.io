@@ -12,7 +12,7 @@
 .school-emblem { display: grid; place-items: center; width: 28px; height: 28px; color: var(--theme-color-soft); }
 .school-emblem svg { width: 21px; height: 21px; stroke-width: 1.35; }
 .education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin-top: .2rem; }
-.education-degree { color: var(--theme-text-color); font-size: .85rem; line-height: 1.5; }
+.education-degree { color: var(--theme-text-color); font-size: .8rem; font-style: italic; font-weight: 500; line-height: 1.5; }
 .education-period { color: #797d88; font-size: .74rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .academic-location { grid-column: 2; color: #797d88; font-size: .75rem; margin-top: .3rem; }
 
