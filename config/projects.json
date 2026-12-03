@@ -1,13 +1,5 @@
 [
   {
-    "title": "NNP Workflows for Proton Diffusion in Y-Doped BaZrO₃",
-    "image": "assets/publications/acsomega26-toc.jpg",
-    "meta": "Materials Simulation",
-    "text": "Comparing neural-network potential workflows for molecular dynamics of proton diffusion in Y-doped BaZrO₃, toward electrolytes for next-generation fuel cells (JST project; published in ACS Omega, 2026).",
-    "action": "github",
-    "link": "https://github.com/Long-Brian-Yang"
-  },
-  {
     "title": "Neural Network Potential Model Overview",
     "image": "assets/projects/nnp-overview.svg",
     "meta": "Open Source",
