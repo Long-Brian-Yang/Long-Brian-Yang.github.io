@@ -109,7 +109,7 @@ export default function Publications() {
           const citationCount = resolveCitationCount(paper.title, citationMap);
           return (
           <article className="publication-card" id={paper.id} key={paper.id}>
-            <img className="publication-image" src={paper.image} alt="" loading="lazy" decoding="async" />
+            <img className="publication-image" src={paper.image} alt={`Figure for ${paper.title}`} loading="lazy" decoding="async" />
             <div className="publication-content">
               <div className="publication-venue">
                 <span className={`venue-tag ${paper.venueType}`}>{paper.venue}</span>

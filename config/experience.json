@@ -3,7 +3,7 @@
     "organization": "NGK Corporation",
     "logo": "assets/logos/ngk.png",
     "period": "2026.08 — 2026.09",
-    "location": "Asia · On-site",
+    "location": "Asia",
     "role": "Research and Development Intern",
     "details": []
   },
@@ -11,7 +11,7 @@
     "organization": "Institute of Science Tokyo",
     "logo": "assets/logos/sciencetokyo.png",
     "period": "2025.03 — Present",
-    "location": "Tokyo, Japan · On-site",
+    "location": "Tokyo, Japan",
     "role": "Research Assistant",
     "details": [
       {
@@ -37,7 +37,7 @@
     "organization": "Fujitsu Research",
     "logo": "assets/logos/fujitsu.svg",
     "period": "2024.09 — 2024.10",
-    "location": "Tokyo, Japan · Hybrid",
+    "location": "Tokyo, Japan",
     "role": "Research and Development Intern",
     "details": [
       {
@@ -54,7 +54,7 @@
     "organization": "Rakuten",
     "logo": "assets/logos/rakuten.svg",
     "period": "2024.08",
-    "location": "Japan · Remote",
+    "location": "Japan",
     "role": "Application Engineer Intern",
     "details": [
       {
@@ -93,7 +93,7 @@
     "organization": "Tokyo Institute of Technology",
     "logo": "assets/logos/tokyotech.png",
     "period": "2024.04 — 2025.03",
-    "location": "Tokyo, Japan · On-site",
+    "location": "Tokyo, Japan",
     "role": "Research Assistant",
     "details": [
       {
@@ -106,7 +106,7 @@
     "organization": "China University of Petroleum",
     "logo": "assets/logos/cup.svg",
     "period": "2021.12 — 2022.04",
-    "location": "Beijing, China · Hybrid",
+    "location": "Beijing, China",
     "role": "Research Assistant",
     "details": [
       {
@@ -119,7 +119,7 @@
     "organization": "Xiaomi Technology",
     "logo": "assets/logos/xiaomi.svg",
     "period": "2021.06 — 2021.09",
-    "location": "Beijing, China · Hybrid",
+    "location": "Beijing, China",
     "role": "Software Development Engineer Intern",
     "details": []
   },
@@ -127,7 +127,6 @@
     "organization": "China Mobile International",
     "logo": "assets/logos/chinamobile.png",
     "period": "2020.07",
-    "location": "Hybrid",
     "role": "Data Scientist Intern",
     "details": []
   },
@@ -135,7 +134,7 @@
     "organization": "China University of Petroleum",
     "logo": "assets/logos/cup.svg",
     "period": "2019.06",
-    "location": "Beijing, China · On-site",
+    "location": "Beijing, China",
     "role": "Project Intern",
     "details": []
   }

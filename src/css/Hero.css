@@ -110,3 +110,5 @@
     border-radius: 2px;
     background: var(--theme-color-soft);
 }
+
+h1.meta-name { margin: 0; line-height: 1.3; }
