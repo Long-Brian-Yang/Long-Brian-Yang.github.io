@@ -30,8 +30,9 @@
 }
 
 .meta-name{
-    font-weight: 900;
-    font-size: 1.5rem;
+    font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 1.7rem;
     font-style: italic;
 }
 .meta-description{
@@ -63,7 +64,7 @@
     border-radius: 8px;
     padding: 4px 12px;
     color: var(--theme-text-color);
-    font-family: 'Sigmar One', serif;
+    font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
     display: flex;
     align-items: center;
     justify-content: center;

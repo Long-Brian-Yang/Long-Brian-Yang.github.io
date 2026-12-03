@@ -3,8 +3,9 @@ strong{
 }
 .card-title{
     color: var(--theme-text-color);
-    font-weight: bolder;
-    font-size: 1.4rem;
-    font-family: 'Sigmar One', serif;
+    font-weight: 650;
+    font-size: 1.65rem;
+    letter-spacing: -0.01em;
+    font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
     /*margin-top: 1rem;*/
 }

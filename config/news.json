@@ -37,6 +37,21 @@
     ]
   },
   {
+    "date": "2026.09",
+    "segments": [
+      {
+        "text": "Gave an "
+      },
+      {
+        "text": "oral presentation",
+        "strong": true
+      },
+      {
+        "text": " at the 138th Meeting of the Catalysis Society of Japan in Kumamoto."
+      }
+    ]
+  },
+  {
     "date": "2026.08",
     "segments": [
       {
@@ -67,22 +82,7 @@
     ]
   },
   {
-    "date": "2025.04",
-    "segments": [
-      {
-        "text": "Selected as a "
-      },
-      {
-        "text": "TAC-MI Fellow",
-        "strong": true
-      },
-      {
-        "text": " (Academy for Convergence of Materials and Informatics)."
-      }
-    ]
-  },
-  {
-    "date": "2025",
+    "date": "2025.07",
     "segments": [
       {
         "text": "Joint paper with Fujitsu Research, "
@@ -100,6 +100,21 @@
       },
       {
         "text": " (INNS DLIA)."
+      }
+    ]
+  },
+  {
+    "date": "2025.04",
+    "segments": [
+      {
+        "text": "Selected as a "
+      },
+      {
+        "text": "TAC-MI Fellow",
+        "strong": true
+      },
+      {
+        "text": " (Academy for Convergence of Materials and Informatics)."
       }
     ]
   },
