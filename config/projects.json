@@ -22,13 +22,5 @@
     "text": "Toolkits for energy-above-hull analysis, grand-potential phase diagrams under H/O/CO₂ conditions, and bandgap/hydration-energy calculations with Materials Project integration, built with Fujitsu Research for high-throughput materials screening.",
     "action": "github",
     "link": "https://github.com/Long-Brian-Yang"
-  },
-  {
-    "title": "Disaster Volunteer Matching Platform",
-    "image": "assets/projects/volunteer-app.svg",
-    "meta": "Web App",
-    "text": "A web application connecting local governments, volunteers, and hotels during disasters. Backend built with FastAPI and SQLite, with API integrations across stakeholders.",
-    "action": "github",
-    "link": "https://github.com/Long-Brian-Yang"
   }
 ]
