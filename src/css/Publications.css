@@ -576,3 +576,5 @@
 @media (max-width: 720px) {
   .presentation-item { grid-template-columns: 1fr; gap: .15rem; }
 }
+
+.presentation-where { color: #797d88; font-variant-numeric: tabular-nums; }

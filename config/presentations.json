@@ -11,11 +11,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "138th CatSJ Meeting (Catalysis Society of Japan)",
+    "event": "138th Meeting of the Catalysis Society of Japan (CatSJ 138)",
     "format": "Oral",
     "scope": "Domestic",
-    "location": "Kumamoto University, Kumamoto",
-    "link": "https://catsj138.infotecs.jp/program_detail/"
+    "location": "Kumamoto, Japan",
+    "link": "https://catsj138.infotecs.jp/program_detail/",
+    "dates": "Sep. 9–11, 2026",
+    "presentationId": "1I12"
   },
   {
     "date": "2026.08",
@@ -30,10 +32,12 @@
       }
     ],
     "event": "10th Tokyo Conference on Advanced Catalytic Science and Technology (TOCAT10)",
-    "location": "Waseda University, Tokyo",
+    "location": "Tokyo, Japan",
     "scope": "International",
     "link": "https://pub.confit.atlas.jp/en/event/tocat10/presentation/TH-07",
-    "format": "Poster"
+    "format": "Poster",
+    "dates": "Aug. 18–23, 2026",
+    "presentationId": "TH-07"
   },
   {
     "date": "2026.06",
@@ -47,12 +51,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "TAC-MI Interim Presentation 2026 (Graduate Major in Materials and Information Sciences)",
-    "location": "Institute of Science Tokyo, Tokyo",
+    "event": "TAC-MI Interim Presentation 2026, Institute of Science Tokyo",
+    "location": "Tokyo, Japan",
     "format": "Oral",
     "scope": "Domestic",
     "kind": "workshop",
-    "link": "https://www.tac-mi.titech.ac.jp/en/activity/2026june-presentation/"
+    "link": "https://www.tac-mi.titech.ac.jp/en/activity/2026june-presentation/",
+    "dates": "Jun. 18, 2026"
   },
   {
     "date": "2026.03",
@@ -66,11 +71,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "SCEJ 91st Annual Meeting",
-    "location": "Kyoto University, Kyoto",
+    "event": "91st Annual Meeting of the Society of Chemical Engineers, Japan (SCEJ 91)",
+    "location": "Kyoto, Japan",
     "scope": "Domestic",
     "format": "Poster",
-    "link": "https://www4.scej.org/meeting/91a/prog/room_PD.html"
+    "link": "https://www4.scej.org/meeting/91a/prog/room_PD.html",
+    "dates": "Mar. 17–19, 2026",
+    "presentationId": "PD360"
   },
   {
     "date": "2026.03",
@@ -84,11 +91,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "137th CatSJ Meeting (Catalysis Society of Japan)",
-    "location": "Institute of Science Tokyo, Tokyo",
+    "event": "137th Meeting of the Catalysis Society of Japan (CatSJ 137)",
+    "location": "Tokyo, Japan",
     "format": "Poster",
     "scope": "Domestic",
-    "link": "https://catsj137.infotecs.jp/program_detail/"
+    "link": "https://catsj137.infotecs.jp/program_detail/",
+    "dates": "Mar. 23–24, 2026",
+    "presentationId": "1P14"
   },
   {
     "date": "2025.07",
@@ -109,7 +118,8 @@
     "location": "Online",
     "scope": "International",
     "link": "https://2025.ijcnn.org/program/workshops",
-    "format": "Oral"
+    "format": "Oral",
+    "dates": "Jun. 30–Jul. 4, 2025"
   },
   {
     "date": "2025.06",
@@ -123,11 +133,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "SCCJ 2025 Spring Meeting (Society of Computer Chemistry, Japan)",
+    "event": "2025 Spring Meeting of the Society of Computer Chemistry, Japan (SCCJ)",
     "format": "Poster",
     "scope": "Domestic",
-    "location": "Institute of Science Tokyo, Tokyo",
-    "link": "https://www.sccj.net/events/nenkai/2025sp/program.html"
+    "location": "Tokyo, Japan",
+    "link": "https://www.sccj.net/events/nenkai/2025sp/program.html",
+    "dates": "Jun. 5–6, 2025",
+    "presentationId": "1P16"
   },
   {
     "date": "2025.06",
@@ -141,12 +153,13 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "SSS & ISE Interdisciplinary Matching Workshop 2025 Spring",
+    "event": "SSS & ISE Interdisciplinary Matching Workshop 2025 Spring, Institute of Science Tokyo",
     "format": "Poster",
     "scope": "Domestic",
     "kind": "workshop",
     "link": "https://www.isct.ac.jp/en/news/cb744pkejnup/",
-    "location": "Institute of Science Tokyo, Tokyo"
+    "location": "Tokyo, Japan",
+    "dates": "Jun. 4, 2025"
   },
   {
     "date": "2025.03",
@@ -160,10 +173,12 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "SCEJ 90th Annual Meeting",
-    "location": "Tokyo University of Science, Tokyo",
+    "event": "90th Annual Meeting of the Society of Chemical Engineers, Japan (SCEJ 90)",
+    "location": "Tokyo, Japan",
     "format": "Poster",
     "scope": "Domestic",
-    "link": "https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long"
+    "link": "https://www4.scej.org/meeting/90a/prog/en_progsearch.html?Re=Yang%20Long",
+    "dates": "Mar. 12–14, 2025",
+    "presentationId": "PB201"
   }
 ]

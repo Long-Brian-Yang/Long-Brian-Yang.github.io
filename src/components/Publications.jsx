@@ -50,7 +50,9 @@ function PresentationList() {
                 <div className="presentation-authors">{item.authors.map((author, index) => author.strong ? <strong key={index}>{author.text}</strong> : <React.Fragment key={index}>{author.text}</React.Fragment>)}</div>
                 <div className="presentation-meta">
                   <span className="presentation-event">{item.event}</span>
-                  {item.location && <span>{item.location}</span>}
+                  {[item.location, item.dates, item.presentationId].filter(Boolean).length > 0 && (
+                    <span className="presentation-where">{[item.location, item.dates, item.presentationId].filter(Boolean).join(" · ")}</span>
+                  )}
                   {item.format && <span className={`presentation-chip is-${item.format.toLowerCase()}`}>{item.format}</span>}
                 </div>
               </div>
