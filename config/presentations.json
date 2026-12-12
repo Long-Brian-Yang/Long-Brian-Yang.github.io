@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026.12",
+    "title": "From Bulk to Surface: Neural Network Potentials for Proton Transport in Y-Doped BaZrO₃",
+    "authors": [
+      {
+        "text": "L. Yang",
+        "strong": true
+      },
+      {
+        "text": " and A. Ishikawa"
+      }
+    ],
+    "event": "TAC-MI Interim Presentation (December 2026), Institute of Science Tokyo",
+    "location": "Tokyo, Japan",
+    "dates": "Dec. 10, 2026",
+    "presentationId": "5",
+    "format": "Oral",
+    "scope": "Domestic",
+    "kind": "workshop"
+  },
+  {
     "date": "2026.09",
     "title": "Termination-Dependent Surface Proton Diffusion Dynamics on Y-Doped BaZrO₃ Revealed by Machine-Learning-Based Molecular Dynamics",
     "authors": [
@@ -51,7 +71,7 @@
         "text": " and A. Ishikawa"
       }
     ],
-    "event": "TAC-MI Interim Presentation 2026, Institute of Science Tokyo",
+    "event": "TAC-MI Interim Presentation (June 2026), Institute of Science Tokyo",
     "location": "Tokyo, Japan",
     "format": "Oral",
     "scope": "Domestic",
