@@ -1,7 +1,7 @@
 [
   {
     "title": "Proton NNP Benchmark",
-    "image": "assets/projects/proton-nnp-benchmark.svg",
+    "image": "assets/publications/acsomega26-toc.jpg",
     "meta": "Open Source",
     "text": "Open-source code for benchmarking fine-tuned neural-network potentials (NEP, MACE, SevenNet) for proton diffusion in Y-doped BaZrO₃ against DFT and experiment. Accompanies our ACS Omega (2026) paper.",
     "action": "github",
