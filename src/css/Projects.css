@@ -32,3 +32,9 @@
   .project-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
   .project-card h3 { min-height: 0; }
 }
+
+/* Two-up grid keeps four projects balanced; optional Docs button sits beside the main action. */
+@media (min-width: 1101px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.project-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.project-link.is-secondary { color: var(--theme-text-color); background: #fff; box-shadow: inset 0 0 0 1px var(--theme-color-border); }
+.project-link.is-secondary:hover { color: var(--theme-text-color); background: var(--theme-color-surface-strong); }

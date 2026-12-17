@@ -1,5 +1,14 @@
 [
   {
+    "title": "AtoMosaic",
+    "image": "assets/projects/atomosaic.png",
+    "meta": "Open Source",
+    "text": "A Python toolkit for building doped, defective, surface, grain-boundary and amorphous structures for atomistic simulation. You set which sites may change and which rules must hold, and it generates matching structures for VASP, GPUMD and LAMMPS, with a 3D viewer and a point-and-click design page.",
+    "action": "github",
+    "link": "https://github.com/ishikawa-group/atomosaic",
+    "docs": "https://ishikawa-group.github.io/atomosaic/"
+  },
+  {
     "title": "Proton NNP Benchmark",
     "image": "assets/publications/acsomega26-toc.jpg",
     "meta": "Open Source",

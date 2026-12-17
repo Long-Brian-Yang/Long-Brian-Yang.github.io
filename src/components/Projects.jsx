@@ -1,6 +1,6 @@
 import React, { useRef, useState } from "react";
 import "../css/Projects.css";
-import { Atom, Globe, Layers, ScanEye, Smartphone } from "lucide-react";
+import { Atom, BookOpen, Globe, Layers, ScanEye, Smartphone } from "lucide-react";
 import { BsStars } from "react-icons/bs";
 import { FaGithub } from "react-icons/fa";
 import { SiHuggingface } from "react-icons/si";
@@ -105,6 +105,7 @@ export default function Projects() {
               {project.note && <div className="project-note">{project.note}</div>}
               <div className="project-actions">
                 <ProjectAction project={project} />
+                {project.docs && <a className="project-link is-secondary" href={project.docs} target="_blank" rel="noreferrer"><BookOpen size={14} aria-hidden="true" /><span>Docs</span></a>}
               </div>
             </div>
           </article>
