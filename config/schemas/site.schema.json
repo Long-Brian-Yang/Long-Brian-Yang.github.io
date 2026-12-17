@@ -28,7 +28,11 @@
         "title": { "$ref": "#/$defs/text" },
         "description": { "$ref": "#/$defs/text" },
         "language": { "type": "string", "pattern": "^[a-zA-Z]{2,8}(-[a-zA-Z0-9]{1,8})*$" },
-        "copyrightName": { "$ref": "#/$defs/text" }
+        "copyrightName": { "$ref": "#/$defs/text" },
+        "visitorMap": {
+          "type": "object", "additionalProperties": false, "required": ["src", "link"],
+          "properties": { "src": { "type": "string", "pattern": "^https://" }, "link": { "$ref": "#/$defs/link" } }
+        }
       }
     },
     "text": { "type": "string", "minLength": 1 },

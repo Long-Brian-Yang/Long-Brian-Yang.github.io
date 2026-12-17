@@ -141,3 +141,7 @@
 }
 
 .footer-updated { margin-left: .5em; opacity: .7; }
+
+.visitor-map { display: flex; justify-content: center; padding: 1.5rem 0 .25rem; }
+.visitor-map img { display: block; width: 180px; height: auto; border-radius: 8px; opacity: .92; transition: opacity .2s; }
+.visitor-map a:hover img { opacity: 1; }

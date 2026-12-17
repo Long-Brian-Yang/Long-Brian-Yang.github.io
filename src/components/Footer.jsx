@@ -18,6 +18,13 @@ export default function Footer() {
 
   return (
     <footer className="site-footer">
+      {import.meta.env.PROD && site.visitorMap && (
+        <div className="visitor-map">
+          <a href={site.visitorMap.link} target="_blank" rel="noreferrer" title="Visitor map">
+            <img src={site.visitorMap.src} alt="Map of website visitors" width="180" height="112" loading="lazy" />
+          </a>
+        </div>
+      )}
       <div className="site-footer-content">
         <p>© {year} {site.copyrightName}. <span className="footer-updated">Last updated: {import.meta.env.VITE_BUILD_DATE}</span></p>
         <button
