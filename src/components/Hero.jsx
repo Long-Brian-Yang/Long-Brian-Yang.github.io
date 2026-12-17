@@ -6,7 +6,7 @@ import { MdEmail } from "react-icons/md";
 import { RiInstagramFill } from "react-icons/ri";
 import { TbBrandOpenai } from "react-icons/tb";
 import { Atom, Camera, FlaskConical, Sparkles } from "lucide-react";
-import { hero } from "../siteConfig";
+import { hero, site } from "../siteConfig";
 const loadResumePreview = () => import("./ResumePreview");
 const ResumePreview = lazy(loadResumePreview);
 
@@ -50,6 +50,11 @@ export default function Hero() {
           const Icon = socialIcons[item.icon];
           return <a key={item.label} aria-label={item.label} title={item.label} href={item.url} target="_blank" rel="noreferrer" className="icon-link">{Icon && <Icon />}</a>;
         })}</div>
+        {import.meta.env.PROD && site.visitorMap && (
+          <a className="visitor-map" href={site.visitorMap.link} target="_blank" rel="noreferrer" title="Visitor map">
+            <img src={site.visitorMap.src} alt="Map of website visitors" width="180" height="112" loading="lazy" />
+          </a>
+        )}
       </div>
     </div>{preview && <Suspense fallback={null}><ResumePreview url={preview.url} name={hero.name} onClose={() => setPreview(null)} /></Suspense>}</div>
   );
